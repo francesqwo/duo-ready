@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T07:50:49Z",
+ "generatedAt": "2026-11-28T20:01:03Z",
  "totals": {
   "tracked": 241,
   "duoReady": 90,
@@ -7,38 +7,14 @@
  },
  "newToday": [
   {
-   "id": "6753807741",
-   "name": "frenzy - friends only"
+   "id": "363738376",
+   "name": "forScore"
   },
   {
-   "id": "1373567447",
-   "name": "Loon"
-  },
-  {
-   "id": "529379082",
-   "name": "Lyft"
-  },
-  {
-   "id": "6831883176",
-   "name": "PropHatCat Sky Simulation"
-  },
-  {
-   "id": "6461348120",
-   "name": "R8 Companion"
-  },
-  {
-   "id": "723134859",
-   "name": "Rakuten: Cash Back & Deals"
-  },
-  {
-   "id": "297430070",
-   "name": "Target: Shop. Style. Save."
-  },
-  {
-   "id": "6446901002",
-   "name": "Threads"
+   "id": "284942719",
+   "name": "Universalis"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 82
+ "skippedKnownDuo": 88
 }
