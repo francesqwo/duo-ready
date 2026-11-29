@@ -1,20 +1,28 @@
 {
- "generatedAt": "2026-11-28T20:01:03Z",
+ "generatedAt": "2026-11-29T07:30:01Z",
  "totals": {
   "tracked": 241,
-  "duoReady": 90,
+  "duoReady": 91,
   "checked": 241
  },
  "newToday": [
   {
-   "id": "363738376",
-   "name": "forScore"
+   "id": "477128284",
+   "name": "Etsy: Shop from Real People"
   },
   {
-   "id": "284942719",
-   "name": "Universalis"
+   "id": "1202650514",
+   "name": "HealthFit"
+  },
+  {
+   "id": "908905093",
+   "name": "Lumy"
+  },
+  {
+   "id": "975770717",
+   "name": "My Earthquake Alerts Pro"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 88
+ "skippedKnownDuo": 87
 }
