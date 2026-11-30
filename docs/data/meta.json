@@ -1,16 +1,32 @@
 {
- "generatedAt": "2026-11-29T20:31:00Z",
+ "generatedAt": "2026-11-30T08:24:52Z",
  "totals": {
   "tracked": 241,
-  "duoReady": 90,
+  "duoReady": 93,
   "checked": 241
  },
  "newToday": [
   {
-   "id": "962194608",
-   "name": "Google Photos: Backup & Edit"
+   "id": "6756866511",
+   "name": "IIWII: Film Simulation Camera"
+  },
+  {
+   "id": "1497473331",
+   "name": "iSTB"
+  },
+  {
+   "id": "754105884",
+   "name": "NightCap Camera: Long Exposure"
+  },
+  {
+   "id": "357404131",
+   "name": "Slow Shutter Cam"
+  },
+  {
+   "id": "284942719",
+   "name": "Universalis"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 89
+ "skippedKnownDuo": 84
 }
