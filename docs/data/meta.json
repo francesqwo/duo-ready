@@ -1,16 +1,28 @@
 {
- "generatedAt": "2026-12-01T02:10:38Z",
+ "generatedAt": "2026-12-02T02:29:33Z",
  "totals": {
-  "tracked": 240,
-  "duoReady": 89,
-  "checked": 235
+  "tracked": 241,
+  "duoReady": 91,
+  "checked": 241
  },
  "newToday": [
   {
-   "id": "1569922923",
-   "name": "Air & Space Fitness Calculator"
+   "id": "390017969",
+   "name": "Due - Reminders & Timers"
+  },
+  {
+   "id": "339407922",
+   "name": "iBend Pipe"
+  },
+  {
+   "id": "6763518834",
+   "name": "NaviBeat: Navidrome Player"
+  },
+  {
+   "id": "546505307",
+   "name": "Zoom Workplace"
   }
  ],
- "errors": 5,
- "skippedKnownDuo": 0
+ "errors": 0,
+ "skippedKnownDuo": 84
 }
