@@ -1,28 +1,36 @@
 {
- "generatedAt": "2026-12-02T02:29:33Z",
+ "generatedAt": "2026-12-03T07:28:19Z",
  "totals": {
-  "tracked": 241,
-  "duoReady": 91,
-  "checked": 241
+  "tracked": 236,
+  "duoReady": 92,
+  "checked": 224
  },
  "newToday": [
   {
-   "id": "390017969",
-   "name": "Due - Reminders & Timers"
+   "id": "401626263",
+   "name": "Airbnb"
   },
   {
-   "id": "339407922",
-   "name": "iBend Pipe"
+   "id": "477128284",
+   "name": "Etsy: Shop from Real People"
   },
   {
-   "id": "6763518834",
-   "name": "NaviBeat: Navidrome Player"
+   "id": "1440996640",
+   "name": "Flat Earth Sun, Moon & Zodiac"
   },
   {
-   "id": "546505307",
-   "name": "Zoom Workplace"
+   "id": "363590051",
+   "name": "Netflix"
+  },
+  {
+   "id": "6461348120",
+   "name": "R8 Companion"
+  },
+  {
+   "id": "371817955",
+   "name": "Sporty's E6B Flight Computer"
   }
  ],
- "errors": 0,
- "skippedKnownDuo": 84
+ "errors": 12,
+ "skippedKnownDuo": 0
 }
