@@ -1,36 +1,36 @@
 {
- "generatedAt": "2026-12-03T07:28:19Z",
+ "generatedAt": "2026-12-04T08:06:04Z",
  "totals": {
-  "tracked": 236,
-  "duoReady": 92,
-  "checked": 224
+  "tracked": 202,
+  "duoReady": 62,
+  "checked": 192
  },
  "newToday": [
   {
-   "id": "401626263",
-   "name": "Airbnb"
+   "id": "6737783441",
+   "name": "(Not Boring) Camera"
   },
   {
-   "id": "477128284",
-   "name": "Etsy: Shop from Real People"
+   "id": "363738376",
+   "name": "forScore"
   },
   {
-   "id": "1440996640",
-   "name": "Flat Earth Sun, Moon & Zodiac"
+   "id": "737479996",
+   "name": "Jingle+"
   },
   {
-   "id": "363590051",
-   "name": "Netflix"
+   "id": "1033342465",
+   "name": "Just Press Record"
   },
   {
-   "id": "6461348120",
-   "name": "R8 Companion"
+   "id": "754105884",
+   "name": "NightCap Camera: Long Exposure"
   },
   {
-   "id": "371817955",
-   "name": "Sporty's E6B Flight Computer"
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery"
   }
  ],
- "errors": 12,
+ "errors": 10,
  "skippedKnownDuo": 0
 }
