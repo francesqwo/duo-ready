@@ -1,148 +1,28 @@
 {
- "generatedAt": "2026-12-04T20:52:11Z",
+ "generatedAt": "2026-12-05T07:53:18Z",
  "totals": {
   "tracked": 242,
-  "duoReady": 94,
-  "checked": 242
+  "duoReady": 91,
+  "checked": 241
  },
  "newToday": [
   {
-   "id": "6791804049",
-   "name": "Apple Knight 3"
+   "id": "6738967033",
+   "name": "CineTemp"
   },
   {
-   "id": "6816474457",
-   "name": "Callsign: Desk Busy Sign"
+   "id": "6833613428",
+   "name": "Clackity – Split Flap Clock"
   },
   {
-   "id": "390017969",
-   "name": "Due - Reminders & Timers"
+   "id": "436491861",
+   "name": "Domino's Pizza USA"
   },
   {
-   "id": "6829417372",
-   "name": "Duo Draw: Party Game"
-  },
-  {
-   "id": "6746760369",
-   "name": "Everlife 2 - Life Simulator"
-  },
-  {
-   "id": "527358348",
-   "name": "Fieldrunners 2"
-  },
-  {
-   "id": "6820516041",
-   "name": "Fineliner"
-  },
-  {
-   "id": "6822860496",
-   "name": "Foldtype"
-  },
-  {
-   "id": "962194608",
-   "name": "Google Photos: Backup & Edit"
-  },
-  {
-   "id": "1623318294",
-   "name": "Gossip Harbor®: Merge & Story"
-  },
-  {
-   "id": "6815742588",
-   "name": "Greens: Mini-golf"
-  },
-  {
-   "id": "6807560962",
-   "name": "IdleLines: Art Tracing App"
-  },
-  {
-   "id": "6828987389",
-   "name": "Looky Looky: Look-at-Me Camera"
-  },
-  {
-   "id": "529379082",
-   "name": "Lyft"
-  },
-  {
-   "id": "6811637729",
-   "name": "Marbles Unhinged: Folding Maze"
-  },
-  {
-   "id": "6826587140",
-   "name": "Midnight Fridge"
-  },
-  {
-   "id": "1534460779",
-   "name": "Mini Mini Farm"
-  },
-  {
-   "id": "6817092898",
-   "name": "Orisuji"
-  },
-  {
-   "id": "1451427298",
-   "name": "Patterned"
-  },
-  {
-   "id": "6814813688",
-   "name": "Penalty Area: Face2Face"
-  },
-  {
-   "id": "6822806944",
-   "name": "PianoFold - Rhythm Game"
-  },
-  {
-   "id": "6826606004",
-   "name": "Pocket Midway"
-  },
-  {
-   "id": "6759608688",
-   "name": "Pokermancer"
-  },
-  {
-   "id": "6670792878",
-   "name": "POOLS™"
-  },
-  {
-   "id": "1659992476",
-   "name": "puffies."
-  },
-  {
-   "id": "6746784702",
-   "name": "Retrocade"
-  },
-  {
-   "id": "1098342019",
-   "name": "Sneaky Sasquatch"
-  },
-  {
-   "id": "6746262752",
-   "name": "solitaire(ish)"
-  },
-  {
-   "id": "550221096",
-   "name": "STARZ"
-  },
-  {
-   "id": "1581052096",
-   "name": "stitch."
-  },
-  {
-   "id": "6813841355",
-   "name": "Toastie: grilled cheese game"
-  },
-  {
-   "id": "6754027574",
-   "name": "TR-49"
-  },
-  {
-   "id": "6740617332",
-   "name": "UnGodly"
-  },
-  {
-   "id": "1606356401",
-   "name": "Zenless Zone Zero"
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery"
   }
  ],
- "errors": 0,
- "skippedKnownDuo": 60
+ "errors": 1,
+ "skippedKnownDuo": 87
 }
