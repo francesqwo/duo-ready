@@ -1,28 +1,32 @@
 {
- "generatedAt": "2026-12-05T07:53:18Z",
+ "generatedAt": "2026-12-05T20:28:55Z",
  "totals": {
   "tracked": 242,
-  "duoReady": 91,
-  "checked": 241
+  "duoReady": 93,
+  "checked": 242
  },
  "newToday": [
   {
-   "id": "6738967033",
-   "name": "CineTemp"
+   "id": "1569922923",
+   "name": "Air & Space Fitness Calculator"
   },
   {
-   "id": "6833613428",
-   "name": "Clackity – Split Flap Clock"
+   "id": "1489470545",
+   "name": "iFacialMocap"
   },
   {
-   "id": "436491861",
-   "name": "Domino's Pizza USA"
+   "id": "457954781",
+   "name": "Lowe's Home Improvement"
   },
   {
-   "id": "497387361",
-   "name": "Taco Bell Fast Food & Delivery"
+   "id": "1062022008",
+   "name": "LumaFusion"
+  },
+  {
+   "id": "6831883176",
+   "name": "PropHatCat Sky Simulation"
   }
  ],
- "errors": 1,
- "skippedKnownDuo": 87
+ "errors": 0,
+ "skippedKnownDuo": 88
 }
