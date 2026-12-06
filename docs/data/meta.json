@@ -1,32 +1,28 @@
 {
- "generatedAt": "2026-12-05T20:28:55Z",
+ "generatedAt": "2026-12-06T07:32:59Z",
  "totals": {
-  "tracked": 242,
-  "duoReady": 93,
-  "checked": 242
+  "tracked": 142,
+  "duoReady": 60,
+  "checked": 142
  },
  "newToday": [
   {
-   "id": "1569922923",
-   "name": "Air & Space Fitness Calculator"
+   "id": "892542000",
+   "name": "Board Game Stats"
   },
   {
-   "id": "1489470545",
-   "name": "iFacialMocap"
+   "id": "1497473331",
+   "name": "iSTB"
   },
   {
-   "id": "457954781",
-   "name": "Lowe's Home Improvement"
+   "id": "325683306",
+   "name": "MyRadar Weather Radar Pro"
   },
   {
-   "id": "1062022008",
-   "name": "LumaFusion"
-  },
-  {
-   "id": "6831883176",
-   "name": "PropHatCat Sky Simulation"
+   "id": "371817955",
+   "name": "Sporty's E6B Flight Computer"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 88
+ "skippedKnownDuo": 56
 }
