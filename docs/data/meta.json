@@ -1,148 +1,40 @@
 {
- "generatedAt": "2026-12-06T20:38:22Z",
+ "generatedAt": "2026-12-07T08:17:49Z",
  "totals": {
-  "tracked": 236,
-  "duoReady": 90,
-  "checked": 230
+  "tracked": 240,
+  "duoReady": 93,
+  "checked": 233
  },
  "newToday": [
   {
-   "id": "6737783441",
-   "name": "(Not Boring) Camera"
+   "id": "401626263",
+   "name": "Airbnb"
   },
   {
-   "id": "545519333",
-   "name": "Amazon Prime Video"
+   "id": "503451073",
+   "name": "Alibaba.com B2B Trade App"
   },
   {
-   "id": "6814210373",
-   "name": "Auday - All-Day Watch Recorder"
+   "id": "892542000",
+   "name": "Board Game Stats"
   },
   {
-   "id": "897446215",
-   "name": "Canva: AI Video & Photo Editor"
+   "id": "390017969",
+   "name": "Due - Reminders & Timers"
   },
   {
-   "id": "711923939",
-   "name": "Cash App"
+   "id": "975770717",
+   "name": "My Earthquake Alerts Pro"
   },
   {
-   "id": "6448311069",
-   "name": "ChatGPT"
+   "id": "530168168",
+   "name": "Paramount+"
   },
   {
-   "id": "6473753684",
-   "name": "Claude by Anthropic"
-  },
-  {
-   "id": "6745274862",
-   "name": "DealSeek: Coupons & Discounts"
-  },
-  {
-   "id": "518684914",
-   "name": "Depop - Buy & Sell Clothes"
-  },
-  {
-   "id": "282614216",
-   "name": "eBay online shopping & selling"
-  },
-  {
-   "id": "477128284",
-   "name": "Etsy: Shop from Real People"
-  },
-  {
-   "id": "6753807741",
-   "name": "frenzy - friends only"
-  },
-  {
-   "id": "284815942",
-   "name": "Google"
-  },
-  {
-   "id": "6477489729",
-   "name": "Google Gemini"
-  },
-  {
-   "id": "962194608",
-   "name": "Google Photos: Backup & Edit"
-  },
-  {
-   "id": "6670324846",
-   "name": "Grok"
-  },
-  {
-   "id": "6760536822",
-   "name": "Health100"
-  },
-  {
-   "id": "389801252",
-   "name": "Instagram"
-  },
-  {
-   "id": "1632713844",
-   "name": "Kalshi: Trade Sports & Events"
-  },
-  {
-   "id": "384830320",
-   "name": "Life360: Family Safety & GPS"
-  },
-  {
-   "id": "6760173601",
-   "name": "Muse from Meta"
-  },
-  {
-   "id": "363590051",
-   "name": "Netflix"
-  },
-  {
-   "id": "1064216828",
-   "name": "Reddit"
-  },
-  {
-   "id": "1223471316",
-   "name": "Shop: Track, Pay, Discover"
-  },
-  {
-   "id": "324684580",
-   "name": "Spotify: Music and Podcasts"
-  },
-  {
-   "id": "550221096",
-   "name": "STARZ"
-  },
-  {
-   "id": "297430070",
-   "name": "Target: Shop. Style. Save."
-  },
-  {
-   "id": "686449807",
-   "name": "Telegram Messenger"
-  },
-  {
-   "id": "1641486558",
-   "name": "Temu: Shop Like a Billionaire"
-  },
-  {
-   "id": "6446901002",
-   "name": "Threads"
-  },
-  {
-   "id": "284942719",
-   "name": "Universalis"
-  },
-  {
-   "id": "1370293473",
-   "name": "VPN - Super Unlimited Proxy"
-  },
-  {
-   "id": "338137227",
-   "name": "Walmart: Shopping & Savings"
-  },
-  {
-   "id": "544007664",
-   "name": "YouTube"
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery"
   }
  ],
- "errors": 6,
- "skippedKnownDuo": 56
+ "errors": 7,
+ "skippedKnownDuo": 0
 }
