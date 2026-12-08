@@ -1,40 +1,32 @@
 {
- "generatedAt": "2026-12-07T08:17:49Z",
+ "generatedAt": "2026-12-08T02:02:42Z",
  "totals": {
-  "tracked": 240,
-  "duoReady": 93,
-  "checked": 233
+  "tracked": 242,
+  "duoReady": 91,
+  "checked": 242
  },
  "newToday": [
   {
-   "id": "401626263",
-   "name": "Airbnb"
+   "id": "1569922923",
+   "name": "Air & Space Fitness Calculator"
   },
   {
-   "id": "503451073",
-   "name": "Alibaba.com B2B Trade App"
+   "id": "529379082",
+   "name": "Lyft"
   },
   {
-   "id": "892542000",
-   "name": "Board Game Stats"
+   "id": "357404131",
+   "name": "Slow Shutter Cam"
   },
   {
-   "id": "390017969",
-   "name": "Due - Reminders & Timers"
+   "id": "1370293473",
+   "name": "VPN - Super Unlimited Proxy"
   },
   {
-   "id": "975770717",
-   "name": "My Earthquake Alerts Pro"
-  },
-  {
-   "id": "530168168",
-   "name": "Paramount+"
-  },
-  {
-   "id": "497387361",
-   "name": "Taco Bell Fast Food & Delivery"
+   "id": "546505307",
+   "name": "Zoom Workplace"
   }
  ],
- "errors": 7,
- "skippedKnownDuo": 0
+ "errors": 0,
+ "skippedKnownDuo": 86
 }
