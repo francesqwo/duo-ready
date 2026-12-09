@@ -1,30 +1,30 @@
 {
- "generatedAt": "2026-12-08T18:23:47Z",
+ "generatedAt": "2026-12-09T11:23:39Z",
  "totals": {
   "tracked": 242,
-  "duoReady": 91,
+  "duoReady": 92,
   "checked": 242
  },
  "newToday": [
   {
-   "id": "503451073",
-   "name": "Alibaba.com B2B Trade App"
+   "id": "6836665970",
+   "name": "Flickey"
   },
   {
-   "id": "6827445474",
-   "name": "FoldTick: Fold Counter"
+   "id": "962194608",
+   "name": "Google Photos: Backup & Edit"
   },
   {
-   "id": "6841396712",
-   "name": "ipodME | Offline Music Player"
+   "id": "6826478625",
+   "name": "Pocket Mac Lab"
   },
   {
-   "id": "1033342465",
-   "name": "Just Press Record"
+   "id": "6831883176",
+   "name": "PropHatCat Sky Simulation"
   },
   {
-   "id": "975770717",
-   "name": "My Earthquake Alerts Pro"
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery"
   }
  ],
  "errors": 0,
