@@ -1,40 +1,44 @@
 {
- "generatedAt": "2026-12-10T03:03:18Z",
+ "generatedAt": "2026-12-10T22:43:18Z",
  "totals": {
-  "tracked": 242,
-  "duoReady": 95,
-  "checked": 242
+  "tracked": 240,
+  "duoReady": 96,
+  "checked": 237
  },
  "newToday": [
   {
-   "id": "1569922923",
-   "name": "Air & Space Fitness Calculator"
+   "id": "401626263",
+   "name": "Airbnb"
   },
   {
-   "id": "6745274862",
-   "name": "DealSeek: Coupons & Discounts"
+   "id": "6768593043",
+   "name": "BlinkDrama - HD Short Dramas"
   },
   {
-   "id": "390017969",
-   "name": "Due - Reminders & Timers"
+   "id": "6803276000",
+   "name": "Claude Duet by Anthropic"
   },
   {
-   "id": "1202650514",
-   "name": "HealthFit"
+   "id": "6443996847",
+   "name": "Frame Crop – Art Mode"
   },
   {
-   "id": "530168168",
-   "name": "Paramount+"
+   "id": "363590051",
+   "name": "Netflix"
   },
   {
-   "id": "6828347986",
-   "name": "Ripple Player"
+   "id": "6744257048",
+   "name": "Tesla Robotaxi"
   },
   {
-   "id": "371817955",
-   "name": "Sporty's E6B Flight Computer"
+   "id": "6838953813",
+   "name": "VHS Effect: 80s Retro Video"
+  },
+  {
+   "id": "6476141662",
+   "name": "Words of Wonders: Search+"
   }
  ],
- "errors": 0,
+ "errors": 3,
  "skippedKnownDuo": 88
 }
