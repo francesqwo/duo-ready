@@ -1,44 +1,32 @@
 {
- "generatedAt": "2026-12-10T22:43:18Z",
+ "generatedAt": "2026-12-11T15:15:24Z",
  "totals": {
-  "tracked": 240,
+  "tracked": 243,
   "duoReady": 96,
-  "checked": 237
+  "checked": 239
  },
  "newToday": [
   {
-   "id": "401626263",
-   "name": "Airbnb"
+   "id": "503451073",
+   "name": "Alibaba.com B2B Trade App"
   },
   {
-   "id": "6768593043",
-   "name": "BlinkDrama - HD Short Dramas"
+   "id": "6738967033",
+   "name": "CineTemp"
   },
   {
-   "id": "6803276000",
-   "name": "Claude Duet by Anthropic"
+   "id": "363738376",
+   "name": "forScore"
   },
   {
-   "id": "6443996847",
-   "name": "Frame Crop – Art Mode"
+   "id": "529379082",
+   "name": "Lyft"
   },
   {
-   "id": "363590051",
-   "name": "Netflix"
-  },
-  {
-   "id": "6744257048",
-   "name": "Tesla Robotaxi"
-  },
-  {
-   "id": "6838953813",
-   "name": "VHS Effect: 80s Retro Video"
-  },
-  {
-   "id": "6476141662",
-   "name": "Words of Wonders: Search+"
+   "id": "754105884",
+   "name": "NightCap Camera: Long Exposure"
   }
  ],
- "errors": 3,
- "skippedKnownDuo": 88
+ "errors": 4,
+ "skippedKnownDuo": 0
 }
