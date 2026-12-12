@@ -1,32 +1,64 @@
 {
- "generatedAt": "2026-12-11T15:15:24Z",
+ "generatedAt": "2026-12-12T09:43:50Z",
  "totals": {
-  "tracked": 243,
-  "duoReady": 96,
-  "checked": 239
+  "tracked": 237,
+  "duoReady": 84,
+  "checked": 226
  },
  "newToday": [
   {
-   "id": "503451073",
-   "name": "Alibaba.com B2B Trade App"
+   "id": "6832087760",
+   "name": "Chord Lab: Chord Synth"
   },
   {
-   "id": "6738967033",
-   "name": "CineTemp"
+   "id": "6752355964",
+   "name": "Dartwords"
   },
   {
-   "id": "363738376",
-   "name": "forScore"
+   "id": "436491861",
+   "name": "Domino's Pizza USA"
   },
   {
-   "id": "529379082",
-   "name": "Lyft"
+   "id": "911121200",
+   "name": "Good Pizza, Great Pizza"
   },
   {
-   "id": "754105884",
-   "name": "NightCap Camera: Long Exposure"
+   "id": "1202650514",
+   "name": "HealthFit"
+  },
+  {
+   "id": "6811637729",
+   "name": "Marbles Unhinged: Folding Maze"
+  },
+  {
+   "id": "6754459969",
+   "name": "Merchant of the Skies"
+  },
+  {
+   "id": "1660590652",
+   "name": "Monopong"
+  },
+  {
+   "id": "6751056652",
+   "name": "Pixel Flow!"
+  },
+  {
+   "id": "1482155847",
+   "name": "Royal Match"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs & Music Maker"
+  },
+  {
+   "id": "426072035",
+   "name": "Touchgrind BMX"
+  },
+  {
+   "id": "720068876",
+   "name": "Touchgrind Skate 2"
   }
  ],
- "errors": 4,
+ "errors": 11,
  "skippedKnownDuo": 0
 }
