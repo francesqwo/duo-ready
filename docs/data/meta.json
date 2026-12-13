@@ -1,64 +1,40 @@
 {
- "generatedAt": "2026-12-12T09:43:50Z",
+ "generatedAt": "2026-12-13T04:34:49Z",
  "totals": {
-  "tracked": 237,
-  "duoReady": 84,
-  "checked": 226
+  "tracked": 243,
+  "duoReady": 87,
+  "checked": 238
  },
  "newToday": [
   {
-   "id": "6832087760",
-   "name": "Chord Lab: Chord Synth"
+   "id": "6754518858",
+   "name": "AviatorWatch"
   },
   {
-   "id": "6752355964",
-   "name": "Dartwords"
+   "id": "6443996847",
+   "name": "Frame Crop – Art Mode"
   },
   {
-   "id": "436491861",
-   "name": "Domino's Pizza USA"
+   "id": "530168168",
+   "name": "Paramount+"
   },
   {
-   "id": "911121200",
-   "name": "Good Pizza, Great Pizza"
+   "id": "6809544853",
+   "name": "Silkada"
   },
   {
-   "id": "1202650514",
-   "name": "HealthFit"
+   "id": "371817955",
+   "name": "Sporty's E6B Flight Computer"
   },
   {
-   "id": "6811637729",
-   "name": "Marbles Unhinged: Folding Maze"
+   "id": "880178264",
+   "name": "Two Dots - Connect the Colors"
   },
   {
-   "id": "6754459969",
-   "name": "Merchant of the Skies"
-  },
-  {
-   "id": "1660590652",
-   "name": "Monopong"
-  },
-  {
-   "id": "6751056652",
-   "name": "Pixel Flow!"
-  },
-  {
-   "id": "1482155847",
-   "name": "Royal Match"
-  },
-  {
-   "id": "6480136315",
-   "name": "Suno - AI Songs & Music Maker"
-  },
-  {
-   "id": "426072035",
-   "name": "Touchgrind BMX"
-  },
-  {
-   "id": "720068876",
-   "name": "Touchgrind Skate 2"
+   "id": "6817187484",
+   "name": "Untraced: Find the Suspect"
   }
  ],
- "errors": 11,
- "skippedKnownDuo": 0
+ "errors": 5,
+ "skippedKnownDuo": 78
 }
