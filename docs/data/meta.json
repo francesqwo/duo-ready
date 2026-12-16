@@ -1,36 +1,32 @@
 {
- "generatedAt": "2026-12-16T08:37:29Z",
+ "generatedAt": "2026-12-16T21:05:50Z",
  "totals": {
-  "tracked": 243,
+  "tracked": 241,
   "duoReady": 89,
-  "checked": 243
+  "checked": 239
  },
  "newToday": [
   {
-   "id": "6738967033",
-   "name": "CineTemp"
+   "id": "6825181273",
+   "name": "AltoPaint: Oil & Watercolor"
   },
   {
-   "id": "390017969",
-   "name": "Due - Reminders & Timers"
+   "id": "962194608",
+   "name": "Google Photos: Backup & Edit"
   },
   {
-   "id": "363738376",
-   "name": "forScore"
+   "id": "1202650514",
+   "name": "HealthFit"
   },
   {
-   "id": "1527063669",
-   "name": "Four | Buy Now, Pay Later"
+   "id": "951937596",
+   "name": "Microsoft Outlook"
   },
   {
-   "id": "371817955",
-   "name": "Sporty's E6B Flight Computer"
-  },
-  {
-   "id": "546505307",
-   "name": "Zoom Workplace"
+   "id": "972387337",
+   "name": "Scrivener"
   }
  ],
- "errors": 0,
- "skippedKnownDuo": 83
+ "errors": 2,
+ "skippedKnownDuo": 84
 }
