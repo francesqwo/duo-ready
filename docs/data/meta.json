@@ -1,36 +1,24 @@
 {
- "generatedAt": "2026-12-17T05:58:21Z",
+ "generatedAt": "2026-12-17T13:01:51Z",
  "totals": {
   "tracked": 243,
-  "duoReady": 93,
-  "checked": 241
+  "duoReady": 95,
+  "checked": 243
  },
  "newToday": [
   {
-   "id": "6827445474",
-   "name": "FoldTick: Fold Counter"
+   "id": "401626263",
+   "name": "Airbnb"
   },
   {
-   "id": "363738376",
-   "name": "forScore"
+   "id": "1202650514",
+   "name": "HealthFit"
   },
   {
-   "id": "6841396712",
-   "name": "ipodME: Retro Music Player"
-  },
-  {
-   "id": "1373567447",
-   "name": "Loon"
-  },
-  {
-   "id": "371817955",
-   "name": "Sporty's E6B Flight Computer"
-  },
-  {
-   "id": "497387361",
-   "name": "Taco Bell Fast Food & Delivery"
+   "id": "6480136315",
+   "name": "Suno - AI Songs & Music Maker"
   }
  ],
- "errors": 2,
- "skippedKnownDuo": 80
+ "errors": 0,
+ "skippedKnownDuo": 91
 }
