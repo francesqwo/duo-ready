@@ -1,24 +1,32 @@
 {
- "generatedAt": "2026-12-17T13:01:51Z",
+ "generatedAt": "2026-12-17T22:04:30Z",
  "totals": {
   "tracked": 243,
-  "duoReady": 95,
+  "duoReady": 94,
   "checked": 243
  },
  "newToday": [
   {
-   "id": "401626263",
-   "name": "Airbnb"
+   "id": "6794501026",
+   "name": "Grok Bot"
   },
   {
-   "id": "1202650514",
-   "name": "HealthFit"
+   "id": "1033342465",
+   "name": "Just Press Record"
   },
   {
-   "id": "6480136315",
-   "name": "Suno - AI Songs & Music Maker"
+   "id": "951937596",
+   "name": "Microsoft Outlook"
+  },
+  {
+   "id": "6746262752",
+   "name": "solitaire(ish)"
+  },
+  {
+   "id": "1370293473",
+   "name": "VPN - Super Unlimited Proxy"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 91
+ "skippedKnownDuo": 89
 }
