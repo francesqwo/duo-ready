@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-18T12:44:19Z",
+ "generatedAt": "2026-12-18T22:01:13Z",
  "totals": {
-  "tracked": 243,
-  "duoReady": 95,
-  "checked": 243
+  "tracked": 242,
+  "duoReady": 94,
+  "checked": 241
  },
  "apps": [
   {
@@ -23,26 +23,6 @@
    "firstSeenDuo": "2026-12-15",
    "sources": [
     "chart-paid"
-   ]
-  },
-  {
-   "id": "401626263",
-   "name": "Airbnb",
-   "seller": "Airbnb, Inc.",
-   "genre": "Travel",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/6b/55/376b553f-1b0a-ab58-6524-7b9a28d7048a/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/airbnb/id401626263",
-   "duo": true,
-   "duoShots": [
-    "1398x2034",
-    "2853x2007"
-   ],
-   "latestRelease": "2026-12-16",
-   "checkedAt": "2026-12-18",
-   "notesMentionDuo": false,
-   "firstSeenDuo": "2026-12-18",
-   "sources": [
-    "chart-free"
    ]
   },
   {
@@ -396,25 +376,6 @@
    ]
   },
   {
-   "id": "282614216",
-   "name": "eBay online shopping & selling",
-   "seller": "eBay Inc.",
-   "genre": "Shopping",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/83/5b/57835b7a-b2d6-4eeb-f6e2-63663b72e08f/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/ebay-online-shopping-selling/id282614216",
-   "duo": true,
-   "duoShots": [
-    "1398x2034"
-   ],
-   "latestRelease": "2026-12-12",
-   "checkedAt": "2026-12-15",
-   "notesMentionDuo": true,
-   "firstSeenDuo": "2026-12-15",
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
    "id": "527358348",
    "name": "Fieldrunners 2",
    "seller": "Subatomic Studios, LLC",
@@ -595,6 +556,26 @@
    ]
   },
   {
+   "id": "962194608",
+   "name": "Google Photos: Backup & Edit",
+   "seller": "Google",
+   "genre": "Photo & Video",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/19/9c/12199c27-50eb-6ae4-b272-b0ff977da295/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/google-photos-backup-edit/id962194608",
+   "duo": true,
+   "duoShots": [
+    "1398x2034",
+    "2007x2853"
+   ],
+   "latestRelease": "2026-12-10",
+   "checkedAt": "2026-12-18",
+   "notesMentionDuo": false,
+   "firstSeenDuo": "2026-12-18",
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
    "id": "6815742588",
    "name": "Greens: Mini-golf",
    "seller": "BSR Films, LLC",
@@ -629,25 +610,6 @@
    "checkedAt": "2026-12-15",
    "notesMentionDuo": false,
    "firstSeenDuo": "2026-12-15",
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
-   "id": "6794501026",
-   "name": "Grok Bot",
-   "seller": "X Corp.",
-   "genre": "Productivity",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/17/96/f11796f3-77f1-71f7-3819-a39b30031023/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/grok-bot/id6794501026",
-   "duo": true,
-   "duoShots": [
-    "2853x2007"
-   ],
-   "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-18",
-   "notesMentionDuo": false,
-   "firstSeenDuo": "2026-12-18",
    "sources": [
     "chart-free"
    ]
@@ -764,25 +726,6 @@
    "checkedAt": "2026-11-27",
    "notesMentionDuo": false,
    "firstSeenDuo": "2026-11-27",
-   "sources": [
-    "chart-paid"
-   ]
-  },
-  {
-   "id": "1033342465",
-   "name": "Just Press Record",
-   "seller": "Open Planet Software",
-   "genre": "Utilities",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/b5/88/c7b58888-8f30-5daa-b1e6-d3bf4c7f304a/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/just-press-record/id1033342465",
-   "duo": true,
-   "duoShots": [
-    "2007x2853"
-   ],
-   "latestRelease": "2026-12-08",
-   "checkedAt": "2026-12-17",
-   "notesMentionDuo": false,
-   "firstSeenDuo": "2026-12-17",
    "sources": [
     "chart-paid"
    ]
@@ -940,6 +883,25 @@
    "firstSeenDuo": "2026-12-12",
    "sources": [
     "featured"
+   ]
+  },
+  {
+   "id": "951937596",
+   "name": "Microsoft Outlook",
+   "seller": "Microsoft Corporation",
+   "genre": "Productivity",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/f2/ae/88f2ae1c-67f8-f575-2e44-a073e5e71f39/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/microsoft-outlook/id951937596",
+   "duo": true,
+   "duoShots": [
+    "2853x2007"
+   ],
+   "latestRelease": "2026-12-14",
+   "checkedAt": "2026-12-18",
+   "notesMentionDuo": false,
+   "firstSeenDuo": "2026-12-18",
+   "sources": [
+    "chart-free"
    ]
   },
   {
@@ -1156,6 +1118,25 @@
    ]
   },
   {
+   "id": "6839538233",
+   "name": "Playout: Get Rewarded",
+   "seller": "TesterMAX",
+   "genre": "Entertainment",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/46/35/9a463578-c245-3900-5f71-96a6507ad47d/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
+   "duo": true,
+   "duoShots": [
+    "2007x2853"
+   ],
+   "latestRelease": "2026-12-12",
+   "checkedAt": "2026-12-18",
+   "notesMentionDuo": false,
+   "firstSeenDuo": "2026-12-18",
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
    "id": "6826478625",
    "name": "Pocket Mac Lab",
    "seller": "Declann Tan",
@@ -1227,6 +1208,26 @@
    "checkedAt": "2026-12-15",
    "notesMentionDuo": false,
    "firstSeenDuo": "2026-12-15",
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
+   "id": "1636235979",
+   "name": "ReelShort - Stream Drama & TV",
+   "seller": "NewLeaf Publishing",
+   "genre": "Entertainment",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/d9/a0/f4d9a03c-175d-69a7-7272-098b082c3667/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/reelshort-stream-drama-tv/id1636235979",
+   "duo": true,
+   "duoShots": [
+    "1398x2034",
+    "2853x2007"
+   ],
+   "latestRelease": "2026-12-14",
+   "checkedAt": "2026-12-18",
+   "notesMentionDuo": false,
+   "firstSeenDuo": "2026-12-18",
    "sources": [
     "chart-free"
    ]
@@ -1444,46 +1445,6 @@
    "firstSeenDuo": "2026-11-17",
    "sources": [
     "chart-paid"
-   ]
-  },
-  {
-   "id": "6480136315",
-   "name": "Suno - AI Songs & Music Maker",
-   "seller": "Suno, Inc.",
-   "genre": "Music",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/7e/5b/ec7e5b50-aec7-98e5-fcf8-0efd0b94967b/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/suno-ai-songs-music-maker/id6480136315",
-   "duo": true,
-   "duoShots": [
-    "1398x2034",
-    "2007x2853",
-    "2853x2007"
-   ],
-   "latestRelease": "2026-12-16",
-   "checkedAt": "2026-12-18",
-   "notesMentionDuo": false,
-   "firstSeenDuo": "2026-12-18",
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
-   "id": "497387361",
-   "name": "Taco Bell Fast Food & Delivery",
-   "seller": "Taco Bell",
-   "genre": "Food & Drink",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/3e/a5/ca3ea527-74ed-222d-0b0e-d95e869d08b7/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/taco-bell-fast-food-delivery/id497387361",
-   "duo": true,
-   "duoShots": [
-    "2853x2007"
-   ],
-   "latestRelease": "2026-12-11",
-   "checkedAt": "2026-12-18",
-   "notesMentionDuo": false,
-   "firstSeenDuo": "2026-12-18",
-   "sources": [
-    "chart-free"
    ]
   },
   {
@@ -1783,6 +1744,25 @@
    ]
   },
   {
+   "id": "1370293473",
+   "name": "VPN - Super Unlimited Proxy",
+   "seller": "Mobile Jump Pte Ltd",
+   "genre": "Productivity",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/e2/bd/c5e2bdf7-a4b0-dc92-1b59-982869ee7118/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/vpn-super-unlimited-proxy/id1370293473",
+   "duo": true,
+   "duoShots": [
+    "2853x2007"
+   ],
+   "latestRelease": "2026-12-07",
+   "checkedAt": "2026-12-18",
+   "notesMentionDuo": false,
+   "firstSeenDuo": "2026-12-18",
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
    "id": "338137227",
    "name": "Walmart: Shopping & Savings",
    "seller": "Walmart",
@@ -1877,6 +1857,23 @@
    ]
   },
   {
+   "id": "6762023973",
+   "name": "7 Brew Coffee",
+   "seller": "Brew Culture, LLC",
+   "genre": "Food & Drink",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/e4/3d/dae43dd6-5229-df2a-e9f5-633d10f8ee56/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/7-brew-coffee/id6762023973",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-14",
+   "checkedAt": "2026-12-18",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
    "id": "1633243177",
    "name": "Ableton Note",
    "seller": "Ableton AG",
@@ -1891,6 +1888,23 @@
    "firstSeenDuo": null,
    "sources": [
     "chart-paid"
+   ]
+  },
+  {
+   "id": "444553167",
+   "name": "ADP Mobile Solutions",
+   "seller": "ADP, Inc",
+   "genre": "Business",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/52/46/6c524610-024c-f64a-6f0c-b736dcb369d6/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/adp-mobile-solutions/id444553167",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-11",
+   "checkedAt": "2026-12-18",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
    ]
   },
   {
@@ -1996,15 +2010,15 @@
    ]
   },
   {
-   "id": "6444631986",
-   "name": "AstroShader",
-   "seller": "AstroShader Limited",
-   "genre": "Photo & Video",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/b4/ed/40b4edb3-0a6b-6bbb-a76f-827714fd2c0f/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/astroshader/id6444631986",
+   "id": "1498550832",
+   "name": "ASCCP Management Guidelines",
+   "seller": "American Society for Colposcopy and Cervical Pathology Inc",
+   "genre": "Medical",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/da/7c/e2da7c71-edda-8aae-70c2-ec4e96b95128/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/asccp-management-guidelines/id1498550832",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-12-03",
+   "latestRelease": "2026-11-03",
    "checkedAt": "2026-12-18",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
@@ -2115,6 +2129,23 @@
    ]
   },
   {
+   "id": "498732510",
+   "name": "Blitzer.de PRO",
+   "seller": "Eifrig Media",
+   "genre": "Navigation",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/c9/f5/e2c9f58c-14d3-7d7b-a6ee-bb8c1bbe3304/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/blitzer-de-pro/id498732510",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-15",
+   "checkedAt": "2026-12-18",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-paid"
+   ]
+  },
+  {
    "id": "6766824098",
    "name": "Block Blast!+",
    "seller": "Hungry Studio",
@@ -2200,6 +2231,23 @@
    ]
   },
   {
+   "id": "298867247",
+   "name": "Chase Mobile®: Bank & Invest",
+   "seller": "JPMorgan Chase & Co.",
+   "genre": "Finance",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/08/fe/d908fee9-c6ff-9f25-0c99-b597a6ecf7e3/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/chase-mobile-bank-invest/id298867247",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-11",
+   "checkedAt": "2026-12-18",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
    "id": "1510944943",
    "name": "Cleanup: Phone Storage Cleaner",
    "seller": "CODEWAY TECHNOLOGIES - FZCO",
@@ -2265,23 +2313,6 @@
    "firstSeenDuo": null,
    "sources": [
     "chart-paid"
-   ]
-  },
-  {
-   "id": "6746114452",
-   "name": "CrimeRadar by TownTalk",
-   "seller": "TownTalk Labs LLC",
-   "genre": "News",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/01/d5/1101d560-b443-05a7-24e9-a61ef37d0e6b/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/crimeradar-by-towntalk/id6746114452",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-16",
-   "checkedAt": "2026-12-18",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
    ]
   },
   {
@@ -2370,23 +2401,6 @@
    ]
   },
   {
-   "id": "1451754591",
-   "name": "DoorDash - Dasher",
-   "seller": "DoorDash, Inc.",
-   "genre": "Business",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/39/d2/9f39d27a-1b1d-fe24-80f9-81dc3b462c1b/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/doordash-dasher/id1451754591",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-18",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
    "id": "719972451",
    "name": "DoorDash: Food, Grocery, More",
    "seller": "DoorDash, Inc.",
@@ -2435,23 +2449,6 @@
    "firstSeenDuo": null,
    "sources": [
     "chart-free"
-   ]
-  },
-  {
-   "id": "6846895980",
-   "name": "Dynamic Auto Painter",
-   "seller": "Mediachance",
-   "genre": "Photo & Video",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/4a/0d/7d4a0ddb-0625-69f6-41f6-2a94159a46f3/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/dynamic-auto-painter/id6846895980",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-18",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
    ]
   },
   {
@@ -2812,20 +2809,20 @@
    ]
   },
   {
-   "id": "1605170923",
-   "name": "GoWish - Your Digital Wishlist",
-   "seller": "Onskeskyen ApS",
-   "genre": "Lifestyle",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/58/94/3b5894e8-2f11-575c-2a9e-1962110b5eb3/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923",
+   "id": "378503081",
+   "name": "Groundwire: VoIP SIP Softphone",
+   "seller": "Acrobits",
+   "genre": "Productivity",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/50/67/a75067a3-f4e3-bfc6-6bd3-5252d1b40733/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/groundwire-voip-sip-softphone/id378503081",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-12-11",
+   "latestRelease": "2026-12-18",
    "checkedAt": "2026-12-18",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
-    "chart-free"
+    "chart-paid"
    ]
   },
   {
@@ -2999,15 +2996,15 @@
    ]
   },
   {
-   "id": "497880658",
-   "name": "J23 - Release Dates & Restocks",
-   "seller": "Plan23, LLC",
-   "genre": "Sports",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/8d/6e/308d6e84-72ae-cf7d-411d-b41f76f150d5/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/j23-release-dates-restocks/id497880658",
+   "id": "1453647914",
+   "name": "iWebTV PRO",
+   "seller": "Swishly inc",
+   "genre": "Photo & Video",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/ec/e2/98ece23a-efd1-00fa-01d6-9936f4dbc0af/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/iwebtv-pro/id1453647914",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-08-04",
+   "latestRelease": "2026-12-18",
    "checkedAt": "2026-12-18",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
@@ -3030,23 +3027,6 @@
    "firstSeenDuo": null,
    "sources": [
     "chart-paid"
-   ]
-  },
-  {
-   "id": "6446202561",
-   "name": "KICK - Live Streaming",
-   "seller": "Kick Streaming",
-   "genre": "Photo & Video",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/0a/43/d80a4376-8fd5-cfc3-e6ad-570093f53814/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/kick-live-streaming/id6446202561",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-18",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
    ]
   },
   {
@@ -3135,6 +3115,23 @@
    ]
   },
   {
+   "id": "1589391989",
+   "name": "Mapper for Safari",
+   "seller": "Alex Kitcoff",
+   "genre": "Utilities",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/87/84/de8784bc-19a5-ffba-abda-1617f739daa0/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/mapper-for-safari/id1589391989",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-05-14",
+   "checkedAt": "2026-12-18",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-paid"
+   ]
+  },
+  {
    "id": "6818062526",
    "name": "Marvel Comics",
    "seller": "WEBTOON ENTERTAINMENT INC.",
@@ -3183,6 +3180,23 @@
    "firstSeenDuo": null,
    "sources": [
     "featured"
+   ]
+  },
+  {
+   "id": "454638411",
+   "name": "Messenger",
+   "seller": "Meta Platforms, Inc.",
+   "genre": "Social Networking",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/fd/a9/69fda90e-4fda-cdd7-1012-cb72e2e2e71c/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/messenger/id454638411",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-17",
+   "checkedAt": "2026-12-18",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
    ]
   },
   {
@@ -3251,40 +3265,6 @@
    "firstSeenDuo": null,
    "sources": [
     "chart-free"
-   ]
-  },
-  {
-   "id": "583922375",
-   "name": "myLightMeter PRO",
-   "seller": "David Quiles",
-   "genre": "Photo & Video",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/a6/bf/e3a6bf3a-0c96-92e9-3a09-360a2d54feb0/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/mylightmeter-pro/id583922375",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-11-24",
-   "checkedAt": "2026-12-18",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
-   ]
-  },
-  {
-   "id": "1396698319",
-   "name": "Necrophonic",
-   "seller": "chris rogers",
-   "genre": "Utilities",
-   "icon": null,
-   "url": "https://apps.apple.com/us/app/necrophonic/id1396698319",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2022-06-19",
-   "checkedAt": "2026-12-18",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
    ]
   },
   {
@@ -3373,15 +3353,15 @@
    ]
   },
   {
-   "id": "1662982304",
-   "name": "Partiful: Party Invite Maker",
-   "seller": "Partiful",
-   "genre": "Lifestyle",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/51/f2/b751f2de-82e6-fd2d-24ab-751deb0bdf93/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/partiful-party-invite-maker/id1662982304",
+   "id": "1397865865",
+   "name": "Package Tracker - pkge Mobile",
+   "seller": "DARADDO APPS",
+   "genre": "Business",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/5f/45/a25f454f-9829-fa11-6bbb-1f568cbc4f89/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/package-tracker-pkge-mobile/id1397865865",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-12-14",
+   "latestRelease": "2026-11-06",
    "checkedAt": "2026-12-18",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
@@ -3433,6 +3413,23 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-10-03",
+   "checkedAt": "2026-12-18",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-paid"
+   ]
+  },
+  {
+   "id": "6448477521",
+   "name": "PewPewPew - Fingergun",
+   "seller": "承远 李",
+   "genre": "Entertainment",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/c5/d4/5ec5d471-cab5-806e-7ef9-1219a183105a/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/pewpewpew-fingergun/id6448477521",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-09-25",
    "checkedAt": "2026-12-18",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
@@ -3628,23 +3625,6 @@
    ]
   },
   {
-   "id": "482066631",
-   "name": "Roku Remote (Official)",
-   "seller": "ROKU INC",
-   "genre": "Entertainment",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/ed/da/31edda12-b650-264f-5213-95f43a837806/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/roku-remote-official/id482066631",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-11",
-   "checkedAt": "2026-12-18",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
    "id": "6805318319",
    "name": "ROLLIE'S: 35mm Film Camera",
    "seller": "마야크루",
@@ -3671,23 +3651,6 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-07",
-   "checkedAt": "2026-12-18",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
-   ]
-  },
-  {
-   "id": "363978811",
-   "name": "Seconds Pro Interval Timer",
-   "seller": "Runloop Ltd",
-   "genre": "Health & Fitness",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/a3/ba/3ca3ba17-d923-0ea0-dac6-45cfc7ec79f4/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/seconds-pro-interval-timer/id363978811",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-11-27",
    "checkedAt": "2026-12-18",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
@@ -3866,6 +3829,23 @@
    ]
   },
   {
+   "id": "331177714",
+   "name": "Starbucks",
+   "seller": "Starbucks Coffee Company",
+   "genre": "Food & Drink",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/fe/27/e6fe27f1-4c4c-833d-5afb-9897ff2eb0ab/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/starbucks/id331177714",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-16",
+   "checkedAt": "2026-12-18",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
    "id": "640564761",
    "name": "Stop Motion Studio Pro",
    "seller": "CATEATER, LLC",
@@ -3951,15 +3931,15 @@
    ]
   },
   {
-   "id": "577628510",
-   "name": "TeamSpeak 3",
-   "seller": "TeamSpeak Systems Inc",
+   "id": "1505636751",
+   "name": "TeleGuard",
+   "seller": "Swisscows AG",
    "genre": "Social Networking",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/5c/e8/945ce87a-83b9-6c94-f6fb-77420c527677/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/teamspeak-3/id577628510",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/e7/08/1fe70816-1196-5c6a-aa39-d34a002025ce/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/teleguard/id1505636751",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-12-03",
+   "latestRelease": "2026-04-17",
    "checkedAt": "2026-12-18",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
@@ -4206,20 +4186,20 @@
    ]
   },
   {
-   "id": "1054033219",
-   "name": "VIZIO Remote (Official)",
-   "seller": "VIZIO",
-   "genre": "Entertainment",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/9f/ec/5c9fec0e-4629-918f-70bc-3518257ec85f/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/vizio-remote-official/id1054033219",
+   "id": "6474207287",
+   "name": "Wagotabi: Learn Japanese",
+   "seller": "WAGOTABI LIMITED",
+   "genre": "Education",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/af/42/40af423b-d01e-ce19-816f-b02780982cf8/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/wagotabi-learn-japanese/id6474207287",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-10-23",
+   "latestRelease": "2026-12-18",
    "checkedAt": "2026-12-18",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
-    "chart-free"
+    "chart-paid"
    ]
   },
   {
