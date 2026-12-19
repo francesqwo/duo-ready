@@ -1,32 +1,52 @@
 {
- "generatedAt": "2026-12-18T22:01:13Z",
+ "generatedAt": "2026-12-19T05:13:59Z",
  "totals": {
-  "tracked": 242,
-  "duoReady": 94,
-  "checked": 241
+  "tracked": 247,
+  "duoReady": 96,
+  "checked": 247
  },
  "newToday": [
   {
-   "id": "962194608",
-   "name": "Google Photos: Backup & Edit"
+   "id": "6737783441",
+   "name": "(Not Boring) Camera"
   },
   {
-   "id": "951937596",
-   "name": "Microsoft Outlook"
+   "id": "6781124119",
+   "name": "BasicClips"
   },
   {
-   "id": "6839538233",
-   "name": "Playout: Get Rewarded"
+   "id": "1033342465",
+   "name": "Just Press Record"
   },
   {
-   "id": "1636235979",
-   "name": "ReelShort - Stream Drama & TV"
+   "id": "6758246000",
+   "name": "Launchy: Rocket Launch Tracker"
   },
   {
-   "id": "1370293473",
-   "name": "VPN - Super Unlimited Proxy"
+   "id": "6759099489",
+   "name": "Marinaid - Meal Planner"
+  },
+  {
+   "id": "6840256769",
+   "name": "PodTunes"
+  },
+  {
+   "id": "6759405064",
+   "name": "Prêt-à-Stylist"
+  },
+  {
+   "id": "363978811",
+   "name": "Seconds Pro Interval Timer"
+  },
+  {
+   "id": "371817955",
+   "name": "Sporty's E6B Flight Computer"
+  },
+  {
+   "id": "497387361",
+   "name": "Taco Bell Fast Food & Delivery"
   }
  ],
- "errors": 1,
- "skippedKnownDuo": 89
+ "errors": 0,
+ "skippedKnownDuo": 86
 }
