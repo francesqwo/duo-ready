@@ -1,24 +1,16 @@
 {
- "generatedAt": "2026-12-19T17:03:15Z",
+ "generatedAt": "2026-12-19T21:17:11Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 97,
+  "duoReady": 96,
   "checked": 247
  },
  "newToday": [
   {
-   "id": "6828383349",
-   "name": "DuoFridge"
-  },
-  {
-   "id": "6794501026",
-   "name": "Grok Bot"
-  },
-  {
-   "id": "1370293473",
-   "name": "VPN - Super Unlimited Proxy"
+   "id": "1440996640",
+   "name": "Flat Earth Sun, Moon & Zodiac"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 94
+ "skippedKnownDuo": 95
 }
