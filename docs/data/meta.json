@@ -1,52 +1,20 @@
 {
- "generatedAt": "2026-12-19T05:13:59Z",
+ "generatedAt": "2026-12-19T12:05:47Z",
  "totals": {
-  "tracked": 247,
+  "tracked": 245,
   "duoReady": 96,
-  "checked": 247
+  "checked": 243
  },
  "newToday": [
   {
-   "id": "6737783441",
-   "name": "(Not Boring) Camera"
+   "id": "401626263",
+   "name": "Airbnb"
   },
   {
-   "id": "6781124119",
-   "name": "BasicClips"
-  },
-  {
-   "id": "1033342465",
-   "name": "Just Press Record"
-  },
-  {
-   "id": "6758246000",
-   "name": "Launchy: Rocket Launch Tracker"
-  },
-  {
-   "id": "6759099489",
-   "name": "Marinaid - Meal Planner"
-  },
-  {
-   "id": "6840256769",
-   "name": "PodTunes"
-  },
-  {
-   "id": "6759405064",
-   "name": "Prêt-à-Stylist"
-  },
-  {
-   "id": "363978811",
-   "name": "Seconds Pro Interval Timer"
-  },
-  {
-   "id": "371817955",
-   "name": "Sporty's E6B Flight Computer"
-  },
-  {
-   "id": "497387361",
-   "name": "Taco Bell Fast Food & Delivery"
+   "id": "6480136315",
+   "name": "Suno - AI Songs & Music Maker"
   }
  ],
- "errors": 0,
- "skippedKnownDuo": 86
+ "errors": 2,
+ "skippedKnownDuo": 94
 }
