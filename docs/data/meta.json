@@ -1,32 +1,28 @@
 {
- "generatedAt": "2026-12-20T12:14:15Z",
+ "generatedAt": "2026-12-20T17:22:31Z",
  "totals": {
-  "tracked": 247,
-  "duoReady": 98,
-  "checked": 247
+  "tracked": 246,
+  "duoReady": 101,
+  "checked": 245
  },
  "newToday": [
   {
-   "id": "401626263",
-   "name": "Airbnb"
+   "id": "503451073",
+   "name": "Alibaba.com B2B Trade App"
   },
   {
-   "id": "6737280679",
-   "name": "FSD Hunter"
+   "id": "962194608",
+   "name": "Google Photos: Backup & Edit"
   },
   {
-   "id": "1497473331",
-   "name": "iSTB"
+   "id": "1033342465",
+   "name": "Just Press Record"
   },
   {
-   "id": "754105884",
-   "name": "NightCap Camera: Long Exposure"
-  },
-  {
-   "id": "972387337",
-   "name": "Scrivener"
+   "id": "1370293473",
+   "name": "VPN - Super Unlimited Proxy"
   }
  ],
- "errors": 0,
- "skippedKnownDuo": 93
+ "errors": 1,
+ "skippedKnownDuo": 97
 }
