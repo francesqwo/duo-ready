@@ -1,28 +1,20 @@
 {
- "generatedAt": "2026-12-20T17:22:31Z",
+ "generatedAt": "2026-12-20T21:36:34Z",
  "totals": {
-  "tracked": 246,
-  "duoReady": 101,
-  "checked": 245
+  "tracked": 247,
+  "duoReady": 100,
+  "checked": 247
  },
  "newToday": [
   {
-   "id": "503451073",
-   "name": "Alibaba.com B2B Trade App"
+   "id": "892542000",
+   "name": "Board Game Stats"
   },
   {
-   "id": "962194608",
-   "name": "Google Photos: Backup & Edit"
-  },
-  {
-   "id": "1033342465",
-   "name": "Just Press Record"
-  },
-  {
-   "id": "1370293473",
-   "name": "VPN - Super Unlimited Proxy"
+   "id": "6461348120",
+   "name": "R8 Companion"
   }
  ],
- "errors": 1,
- "skippedKnownDuo": 97
+ "errors": 0,
+ "skippedKnownDuo": 98
 }
