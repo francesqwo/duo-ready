@@ -1,36 +1,32 @@
 {
- "generatedAt": "2026-12-20T05:02:01Z",
+ "generatedAt": "2026-12-20T12:14:15Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 96,
+  "duoReady": 98,
   "checked": 247
  },
  "newToday": [
   {
-   "id": "6738967033",
-   "name": "CineTemp"
+   "id": "401626263",
+   "name": "Airbnb"
   },
   {
-   "id": "436491861",
-   "name": "Domino's Pizza USA"
+   "id": "6737280679",
+   "name": "FSD Hunter"
   },
   {
-   "id": "1666653815",
-   "name": "HBO Max: Stream Movies & TV"
+   "id": "1497473331",
+   "name": "iSTB"
   },
   {
-   "id": "530168168",
-   "name": "Paramount+"
+   "id": "754105884",
+   "name": "NightCap Camera: Long Exposure"
   },
   {
-   "id": "6845293451",
-   "name": "Pod Duo"
-  },
-  {
-   "id": "6848137130",
-   "name": "YourPod"
+   "id": "972387337",
+   "name": "Scrivener"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 89
+ "skippedKnownDuo": 93
 }
