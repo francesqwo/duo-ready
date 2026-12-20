@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:17:11Z",
+ "generatedAt": "2026-12-20T05:02:01Z",
  "totals": {
   "tracked": 247,
   "duoReady": 96,
@@ -7,10 +7,30 @@
  },
  "newToday": [
   {
-   "id": "1440996640",
-   "name": "Flat Earth Sun, Moon & Zodiac"
+   "id": "6738967033",
+   "name": "CineTemp"
+  },
+  {
+   "id": "436491861",
+   "name": "Domino's Pizza USA"
+  },
+  {
+   "id": "1666653815",
+   "name": "HBO Max: Stream Movies & TV"
+  },
+  {
+   "id": "530168168",
+   "name": "Paramount+"
+  },
+  {
+   "id": "6845293451",
+   "name": "Pod Duo"
+  },
+  {
+   "id": "6848137130",
+   "name": "YourPod"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 95
+ "skippedKnownDuo": 89
 }

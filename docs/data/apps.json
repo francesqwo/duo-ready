@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:17:11Z",
+ "generatedAt": "2026-12-20T05:02:01Z",
  "totals": {
   "tracked": 247,
   "duoReady": 96,
@@ -202,6 +202,25 @@
    ]
   },
   {
+   "id": "6738967033",
+   "name": "CineTemp",
+   "seller": "TKNYE",
+   "genre": "Photo & Video",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/08/56/d208561e-6a73-bf97-ef48-ddc8d6a06d07/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/cinetemp/id6738967033",
+   "duo": true,
+   "duoShots": [
+    "2853x2007"
+   ],
+   "latestRelease": "2026-11-07",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": true,
+   "firstSeenDuo": "2026-12-20",
+   "sources": [
+    "chart-paid"
+   ]
+  },
+  {
    "id": "6473753684",
    "name": "Claude by Anthropic",
    "seller": "Anthropic PBC",
@@ -313,6 +332,25 @@
    "checkedAt": "2026-12-15",
    "notesMentionDuo": false,
    "firstSeenDuo": "2026-12-15",
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
+   "id": "436491861",
+   "name": "Domino's Pizza USA",
+   "seller": "Domino's Pizza LLC",
+   "genre": "Food & Drink",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/e4/ae/fce4ae88-986a-1d8b-2f9a-2065033a63cf/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/dominos-pizza-usa/id436491861",
+   "duo": true,
+   "duoShots": [
+    "1398x2034"
+   ],
+   "latestRelease": "2026-12-09",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": "2026-12-20",
    "sources": [
     "chart-free"
    ]
@@ -596,42 +634,23 @@
    ]
   },
   {
-   "id": "6760536822",
-   "name": "Health100",
-   "seller": "Health100 LLC",
-   "genre": "Medical",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/1b/82/c81b8235-1280-64f1-3460-991797ae0a58/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/health100/id6760536822",
+   "id": "1666653815",
+   "name": "HBO Max: Stream Movies & TV",
+   "seller": "WarnerMedia Global Digital Services, LLC",
+   "genre": "Entertainment",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/4b/21/244b2163-e1fe-e56d-4095-980f428303d3/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/hbo-max-stream-movies-tv/id1666653815",
    "duo": true,
    "duoShots": [
-    "2007x2853"
-   ],
-   "latestRelease": "2026-12-11",
-   "checkedAt": "2026-12-15",
-   "notesMentionDuo": false,
-   "firstSeenDuo": "2026-12-15",
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
-   "id": "339407922",
-   "name": "iBend Pipe",
-   "seller": "Francisco Alcala",
-   "genre": "Productivity",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/b3/41/00b34121-39f8-83bf-8915-0177f28625b8/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/ibend-pipe/id339407922",
-   "duo": true,
-   "duoShots": [
-    "2007x2853",
+    "1398x2034",
     "2853x2007"
    ],
-   "latestRelease": "2026-11-26",
-   "checkedAt": "2026-12-02",
+   "latestRelease": "2026-12-10",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
-   "firstSeenDuo": "2026-12-02",
+   "firstSeenDuo": "2026-12-20",
    "sources": [
-    "chart-paid"
+    "chart-free"
    ]
   },
   {
@@ -788,26 +807,6 @@
    "firstSeenDuo": "2026-12-04",
    "sources": [
     "featured"
-   ]
-  },
-  {
-   "id": "1373567447",
-   "name": "Loon",
-   "seller": "Loon Lab Limited",
-   "genre": "Utilities",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/d9/a9/2cd9a9ce-304c-1c2f-e856-ab92cdabc982/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/loon/id1373567447",
-   "duo": true,
-   "duoShots": [
-    "1398x2034",
-    "2853x2007"
-   ],
-   "latestRelease": "2026-12-10",
-   "checkedAt": "2026-12-17",
-   "notesMentionDuo": false,
-   "firstSeenDuo": "2026-12-17",
-   "sources": [
-    "chart-paid"
    ]
   },
   {
@@ -1024,6 +1023,25 @@
    ]
   },
   {
+   "id": "530168168",
+   "name": "Paramount+",
+   "seller": "CBS Interactive",
+   "genre": "Entertainment",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/41/e4/6841e443-af32-d43e-2cc7-ad85c7a34f48/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/paramount/id530168168",
+   "duo": true,
+   "duoShots": [
+    "1398x2034"
+   ],
+   "latestRelease": "2026-12-10",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": "2026-12-20",
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
    "id": "357421934",
    "name": "PeakFinder",
    "seller": "PeakFinder GmbH",
@@ -1114,6 +1132,25 @@
    "checkedAt": "2026-12-09",
    "notesMentionDuo": true,
    "firstSeenDuo": "2026-12-09",
+   "sources": [
+    "chart-paid"
+   ]
+  },
+  {
+   "id": "6845293451",
+   "name": "Pod Duo",
+   "seller": "Tyronne Leon-Fernandez",
+   "genre": "Music",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/e3/44/5be34419-fa3a-aab9-ab1b-a9a6781ec352/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/pod-duo/id6845293451",
+   "duo": true,
+   "duoShots": [
+    "1398x2034"
+   ],
+   "latestRelease": "2026-12-18",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": true,
+   "firstSeenDuo": "2026-12-20",
    "sources": [
     "chart-paid"
    ]
@@ -1279,37 +1316,16 @@
    "name": "Satisfy: ASMR Fidget Toys",
    "seller": "Pietro Messineo (CZ)",
    "genre": "Entertainment",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/1f/f4/c21ff461-434c-a082-d0cc-7790de0116ec/Placeholder.mill/96x96bb.png",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/9b/ae/3f9bae2b-1553-286c-575a-6f48c98b9323/Placeholder.mill/96x96bb.png",
    "url": "https://apps.apple.com/us/app/satisfy-asmr-fidget-toys/id6821710782",
    "duo": true,
    "duoShots": [
     "2853x2007"
    ],
-   "latestRelease": "2026-11-06",
-   "checkedAt": "2026-11-20",
+   "latestRelease": "2026-12-10",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": "2026-11-20",
-   "sources": [
-    "chart-paid"
-   ]
-  },
-  {
-   "id": "972387337",
-   "name": "Scrivener",
-   "seller": "Literature & Latte",
-   "genre": "Productivity",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/47/06/e94706df-a38d-069c-d05b-b6ec3d9bc039/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/scrivener/id972387337",
-   "duo": true,
-   "duoShots": [
-    "1398x2034",
-    "2007x2853",
-    "2853x2007"
-   ],
-   "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-16",
-   "notesMentionDuo": true,
-   "firstSeenDuo": "2026-12-16",
    "sources": [
     "chart-paid"
    ]
@@ -1392,25 +1408,6 @@
    "firstSeenDuo": "2026-12-17",
    "sources": [
     "featured"
-   ]
-  },
-  {
-   "id": "371817955",
-   "name": "Sporty's E6B Flight Computer",
-   "seller": "Sporty's Pilot Shop",
-   "genre": "Navigation",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/79/84/3e798442-21c9-ae81-57a3-e82bdc56e1e3/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/sportys-e6b-flight-computer/id371817955",
-   "duo": true,
-   "duoShots": [
-    "1398x2034"
-   ],
-   "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": true,
-   "firstSeenDuo": "2026-12-19",
-   "sources": [
-    "chart-paid"
    ]
   },
   {
@@ -1806,25 +1803,6 @@
    ]
   },
   {
-   "id": "1370293473",
-   "name": "VPN - Super Unlimited Proxy",
-   "seller": "Mobile Jump Pte Ltd",
-   "genre": "Productivity",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/e2/bd/c5e2bdf7-a4b0-dc92-1b59-982869ee7118/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/vpn-super-unlimited-proxy/id1370293473",
-   "duo": true,
-   "duoShots": [
-    "2853x2007"
-   ],
-   "latestRelease": "2026-12-07",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": "2026-12-19",
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
    "id": "338137227",
    "name": "Walmart: Shopping & Savings",
    "seller": "Walmart",
@@ -1883,6 +1861,25 @@
    ]
   },
   {
+   "id": "6848137130",
+   "name": "YourPod",
+   "seller": "Aaron Strickland",
+   "genre": "Music",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/3b/e0/c63be00d-32f8-f97b-f567-a239fb302d2c/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/yourpod/id6848137130",
+   "duo": true,
+   "duoShots": [
+    "1398x2034"
+   ],
+   "latestRelease": "2026-12-18",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": "2026-12-20",
+   "sources": [
+    "chart-paid"
+   ]
+  },
+  {
    "id": "6793744610",
    "name": "2AM CAM",
    "seller": "Aiden Magarian",
@@ -1892,7 +1889,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-09",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -1909,7 +1906,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -1926,58 +1923,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-10-22",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
-   ]
-  },
-  {
-   "id": "967040652",
-   "name": "Affirm: Buy now, pay over time",
-   "seller": "Affirm, Inc.",
-   "genre": "Shopping",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/e8/83/5ce88368-1a4f-0c8a-9bf7-1214da90e99e/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/affirm-buy-now-pay-over-time/id967040652",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
-   "id": "436672029",
-   "name": "AliExpress - Shopping App",
-   "seller": "Alibaba",
-   "genre": "Shopping",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/55/67/1d55679c-c77c-3f90-c03b-4fbbffcb4ed2/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/aliexpress-shopping-app/id436672029",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-10",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
-   "id": "1428802675",
-   "name": "Alimentor 2: Custody Tracker",
-   "seller": "Tomasz Domanski",
-   "genre": "Productivity",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/0b/7e/4a0b7e68-c8db-a723-9e03-38b56210d4a7/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/alimentor-2-custody-tracker/id1428802675",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-09-13",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -1994,7 +1940,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-08",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2011,7 +1957,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-09",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2028,7 +1974,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-12",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2045,11 +1991,45 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-05",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
     "chart-paid"
+   ]
+  },
+  {
+   "id": "1210584625",
+   "name": "Audyssey MultEQ Editor app",
+   "seller": "D&M Holdings",
+   "genre": "Music",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/de/af/7fdeaf84-627e-d084-f5b1-db70d505955d/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/audyssey-multeq-editor-app/id1210584625",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-08-17",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-paid"
+   ]
+  },
+  {
+   "id": "990062908",
+   "name": "Aura Frames",
+   "seller": "Aura Home, Inc.",
+   "genre": "Photo & Video",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/ff/dc/f9ffdcf7-d019-600c-48ac-b29bbf2b0b9b/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/aura-frames/id990062908",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-12",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
    ]
   },
   {
@@ -2062,7 +2042,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-09-12",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2079,7 +2059,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2096,7 +2076,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-20",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": true,
    "firstSeenDuo": null,
    "sources": [
@@ -2113,7 +2093,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-11",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2130,28 +2110,11 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-02",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
     "chart-free"
-   ]
-  },
-  {
-   "id": "498732510",
-   "name": "Blitzer.de PRO",
-   "seller": "Eifrig Media",
-   "genre": "Navigation",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/c9/f5/e2c9f58c-14d3-7d7b-a6ee-bb8c1bbe3304/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/blitzer-de-pro/id498732510",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
    ]
   },
   {
@@ -2164,7 +2127,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-16",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2181,7 +2144,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-08",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2198,7 +2161,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-16",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2215,7 +2178,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-09",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2232,7 +2195,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2249,28 +2212,11 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2025-08-09",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
     "chart-paid"
-   ]
-  },
-  {
-   "id": "298867247",
-   "name": "Chase Mobile®: Bank & Invest",
-   "seller": "JPMorgan Chase & Co.",
-   "genre": "Finance",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/08/fe/d908fee9-c6ff-9f25-0c99-b597a6ecf7e3/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/chase-mobile-bank-invest/id298867247",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-11",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
    ]
   },
   {
@@ -2283,7 +2229,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-19",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2300,7 +2246,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2312,13 +2258,13 @@
    "name": "Cloud Baby Monitor",
    "seller": "VIGI Limited",
    "genre": "Lifestyle",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/df/cb/95dfcb9d-0d2b-74b4-b43f-95fcb842e290/Placeholder.mill/96x96bb.png",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/96/f5/0e96f56b-88a2-366e-2a63-445a51e87af5/Placeholder.mill/96x96bb.png",
    "url": "https://apps.apple.com/us/app/cloud-baby-monitor/id432791399",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-12-09",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": true,
+   "latestRelease": "2026-12-19",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
     "chart-paid"
@@ -2334,7 +2280,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-09",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2351,7 +2297,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2368,7 +2314,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2385,7 +2331,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-13",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2402,7 +2348,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2025-07-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2419,7 +2365,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2436,7 +2382,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-05",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2453,7 +2399,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2470,7 +2416,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2487,7 +2433,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-09",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2504,7 +2450,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-24",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2521,7 +2467,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-05",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2538,7 +2484,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2555,11 +2501,28 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
     "chart-free"
+   ]
+  },
+  {
+   "id": "6814964642",
+   "name": "DuctWise HVAC Duct Calculator",
+   "seller": "Yaniv van der Stigchel",
+   "genre": "Utilities",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/15/45/211545b9-d4cd-555c-852f-21be6d62250b/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/ductwise-hvac-duct-calculator/id6814964642",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-16",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-paid"
    ]
   },
   {
@@ -2572,7 +2535,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-20",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": true,
    "firstSeenDuo": null,
    "sources": [
@@ -2589,7 +2552,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": true,
    "firstSeenDuo": null,
    "sources": [
@@ -2606,24 +2569,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2025-07-25",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
-   ]
-  },
-  {
-   "id": "6788989728",
-   "name": "EasyTier",
-   "seller": "Chengdu Yisitai Technology Co., Ltd.",
-   "genre": "Utilities",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/57/40/f4574038-83b2-bacf-8484-c4b31642642d/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/easytier/id6788989728",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2640,7 +2586,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-02",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2657,7 +2603,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2674,7 +2620,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2691,7 +2637,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2708,7 +2654,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2725,7 +2671,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2742,7 +2688,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-16",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2759,7 +2705,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2776,7 +2722,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-05-09",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2793,7 +2739,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-11",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2810,7 +2756,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2827,7 +2773,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2844,28 +2790,11 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-08-23",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
     "chart-paid"
-   ]
-  },
-  {
-   "id": "388497605",
-   "name": "Google Authenticator",
-   "seller": "Google",
-   "genre": "Utilities",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/e5/59/00e5598b-a11e-05ce-59c4-8bbd051340e3/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/google-authenticator/id388497605",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-01",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
    ]
   },
   {
@@ -2878,24 +2807,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
-   "id": "507874739",
-   "name": "Google Drive",
-   "seller": "Google",
-   "genre": "Productivity",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/b5/da/80b5dae5-b45a-5c73-3524-8db9eff2b539/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/google-drive/id507874739",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2912,7 +2824,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-16",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2929,45 +2841,11 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-11",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
     "chart-free"
-   ]
-  },
-  {
-   "id": "6752552771",
-   "name": "GovAuctions.com - Shop Surplus",
-   "seller": "Auctions",
-   "genre": "Shopping",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/2c/3c/d92c3cb6-e7c1-d79b-4d2c-74d1c65a36a8/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/govauctions-com-shop-surplus/id6752552771",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-09",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
-   "id": "378503081",
-   "name": "Groundwire: VoIP SIP Softphone",
-   "seller": "Acrobits",
-   "genre": "Productivity",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/50/67/a75067a3-f4e3-bfc6-6bd3-5252d1b40733/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/groundwire-voip-sip-softphone/id378503081",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
    ]
   },
   {
@@ -2980,7 +2858,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-28",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -2997,7 +2875,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3014,7 +2892,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3031,7 +2909,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-07",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": true,
    "firstSeenDuo": null,
    "sources": [
@@ -3048,7 +2926,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-08",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3065,7 +2943,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3082,7 +2960,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-01-28",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3099,7 +2977,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3116,7 +2994,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3133,7 +3011,24 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-paid"
+   ]
+  },
+  {
+   "id": "794841332",
+   "name": "JB4 Mobile",
+   "seller": "Dmac Mobile Developments, LLC",
+   "genre": "Sports",
+   "icon": null,
+   "url": "https://apps.apple.com/us/app/jb4-mobile/id794841332",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-01-08",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3150,7 +3045,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-10",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3167,7 +3062,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3184,7 +3079,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3201,7 +3096,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-07",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3218,7 +3113,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-01-26",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3226,16 +3121,33 @@
    ]
   },
   {
-   "id": "1371140984",
-   "name": "Living Worlds - Mark Ferrari",
-   "seller": "Pixfabrik",
-   "genre": "Entertainment",
-   "icon": null,
-   "url": "https://apps.apple.com/us/app/living-worlds-mark-ferrari/id1371140984",
+   "id": "1505065609",
+   "name": "Love, Manuela",
+   "seller": "Passion For Baking AS",
+   "genre": "Food & Drink",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/15/ee/9a15eeef-3ecb-b457-1acf-37ee1cd6b31f/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/love-manuela/id1505065609",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2022-12-01",
-   "checkedAt": "2026-12-19",
+   "latestRelease": "2026-05-27",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-paid"
+   ]
+  },
+  {
+   "id": "6806721202",
+   "name": "M8 Music Tracker",
+   "seller": "Dirtywave",
+   "genre": "Music",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/af/4c/2faf4cf1-f5aa-2924-d373-24edc4b6dd04/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/m8-music-tracker/id6806721202",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-14",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3252,7 +3164,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3269,7 +3181,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-21",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3281,12 +3193,12 @@
    "name": "MeltLand",
    "seller": "Masataka Hakozaki",
    "genre": "Action",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/f2/93/cef2934f-3786-5f86-049d-d0afefd1d000/Placeholder.mill/96x96bb.png",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/b8/10/0cb810a3-d6ea-e0f6-2d94-cabf03e39b68/Placeholder.mill/96x96bb.png",
    "url": "https://apps.apple.com/us/app/meltland/id1361506315",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-12-08",
-   "checkedAt": "2026-12-19",
+   "latestRelease": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3298,12 +3210,12 @@
    "name": "Meta AI",
    "seller": "Meta Platforms, Inc.",
    "genre": "Productivity",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/82/57/17825715-9d19-a352-91c1-27bbc3f51781/Placeholder.mill/96x96bb.png",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/bd/8e/9abd8e41-7e28-be0d-69be-ba0251113116/Placeholder.mill/96x96bb.png",
    "url": "https://apps.apple.com/us/app/meta-ai/id1558240027",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-12-11",
-   "checkedAt": "2026-12-19",
+   "latestRelease": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3320,7 +3232,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3328,16 +3240,16 @@
    ]
   },
   {
-   "id": "405835358",
-   "name": "MilGPS",
-   "seller": "Cascode Labs Pty Ltd",
-   "genre": "Navigation",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/aa/ee/89aaeebd-c6a7-b22e-c1df-2ecc72d98d57/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/milgps/id405835358",
+   "id": "583922375",
+   "name": "myLightMeter PRO",
+   "seller": "David Quiles",
+   "genre": "Photo & Video",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/a6/bf/e3a6bf3a-0c96-92e9-3a09-360a2d54feb0/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/mylightmeter-pro/id583922375",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-11-29",
-   "checkedAt": "2026-12-19",
+   "latestRelease": "2026-11-24",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3354,7 +3266,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2022-06-19",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3371,7 +3283,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-11",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3388,7 +3300,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-07",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": true,
    "firstSeenDuo": null,
    "sources": [
@@ -3405,7 +3317,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3422,7 +3334,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-10-23",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3439,7 +3351,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-29",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3456,24 +3368,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
-   "id": "1397865865",
-   "name": "Package Tracker - pkge Mobile",
-   "seller": "DARADDO APPS",
-   "genre": "Business",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/5f/45/a25f454f-9829-fa11-6bbb-1f568cbc4f89/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/package-tracker-pkge-mobile/id1397865865",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-11-06",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3490,7 +3385,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3507,7 +3402,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3524,7 +3419,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-06",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3541,7 +3436,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-10-03",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3558,7 +3453,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-09-02",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3570,12 +3465,12 @@
    "name": "PineDrama - Short Dramas",
    "seller": "TikTok Ltd.",
    "genre": "Entertainment",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/c3/80/17c3809e-8803-e4ca-0862-0fba794badaa/Placeholder.mill/96x96bb.png",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/83/cd/8a83cd63-d591-6e59-89fe-e03699f3b825/Placeholder.mill/96x96bb.png",
    "url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-12-12",
-   "checkedAt": "2026-12-19",
+   "latestRelease": "2026-12-20",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3592,7 +3487,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-09",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3604,12 +3499,12 @@
    "name": "play_music_theory",
    "seller": "TALA RAE SCHLOSSBERG",
    "genre": "Music",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/a7/95/cea795a4-2dce-99ee-9286-2667577f9804/Placeholder.mill/96x96bb.png",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/4c/cd/944ccd1f-b856-b7f0-1da9-c5da8e60092c/Placeholder.mill/96x96bb.png",
    "url": "https://apps.apple.com/us/app/play-music-theory/id6800616114",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "latestRelease": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3626,7 +3521,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2015-08-20",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3643,24 +3538,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-10-21",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
-   ]
-  },
-  {
-   "id": "6815791955",
-   "name": "Private LLM - Offline AI Chat",
-   "seller": "Numen Technologies Limited",
-   "genre": "Productivity",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/bf/69/94bf69c5-93aa-0f1d-13d7-16f650373a6e/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/private-llm-offline-ai-chat/id6815791955",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3677,7 +3555,24 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-10-24",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-paid"
+   ]
+  },
+  {
+   "id": "1543684531",
+   "name": "QZ Fitness",
+   "seller": "Roberto Viola",
+   "genre": "Sports",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/91/fa/d291fadb-9915-79cb-d8a8-b296e0faf2e5/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/qz-fitness/id1543684531",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-09-02",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3694,7 +3589,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-08",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": true,
    "firstSeenDuo": null,
    "sources": [
@@ -3711,7 +3606,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2025-11-07",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3719,16 +3614,33 @@
    ]
   },
   {
+   "id": "502912815",
+   "name": "Regal: Movie Tickets Made Easy",
+   "seller": "Regal Cinemas",
+   "genre": "Entertainment",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/cb/f9/04cbf98f-d2e8-baa1-b28f-4ca58224e502/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/regal-movie-tickets-made-easy/id502912815",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-01",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
    "id": "6751921248",
    "name": "Rips by Triumph",
    "seller": "Triumph Arcade",
    "genre": "Shopping",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/2a/d3/d72ad33f-7104-98ab-547d-5d731f44bc2f/Placeholder.mill/96x96bb.png",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/b4/e0/0bb4e06a-3371-3f66-95af-01e5464fe4ff/Placeholder.mill/96x96bb.png",
    "url": "https://apps.apple.com/us/app/rips-by-triumph/id6751921248",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-19",
+   "latestRelease": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3745,7 +3657,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-11",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3762,7 +3674,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-09",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3779,7 +3691,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-07",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3796,7 +3708,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-10-29",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3813,7 +3725,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3821,16 +3733,16 @@
    ]
   },
   {
-   "id": "430234732",
-   "name": "Site Audit Pro",
-   "seller": "Veam Studios Ltd",
-   "genre": "Productivity",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/79/de/bc79dedc-c97f-ccef-33e7-c845cd316ffc/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/site-audit-pro/id430234732",
+   "id": "1236011411",
+   "name": "Sibley Birds 2nd Edition",
+   "seller": "mydigitalearth.com",
+   "genre": "Reference",
+   "icon": null,
+   "url": "https://apps.apple.com/us/app/sibley-birds-2nd-edition/id1236011411",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-12-16",
-   "checkedAt": "2026-12-19",
+   "latestRelease": "2025-03-26",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3847,11 +3759,28 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-02",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
     "chart-paid"
+   ]
+  },
+  {
+   "id": "1222822904",
+   "name": "SmartThings",
+   "seller": "Samsung Electronics Co., Ltd.",
+   "genre": "Lifestyle",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/10/37/de103722-03f5-2e44-0afe-5a74be1dfddd/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/smartthings/id1222822904",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-08",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
    ]
   },
   {
@@ -3864,7 +3793,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-16",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3881,7 +3810,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-23",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3898,7 +3827,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-07",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3915,7 +3844,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-10-07",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3932,7 +3861,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-10-31",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3949,7 +3878,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2024-09-25",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -3966,11 +3895,28 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-16",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
     "chart-free"
+   ]
+  },
+  {
+   "id": "640564761",
+   "name": "Stop Motion Studio Pro",
+   "seller": "CATEATER, LLC",
+   "genre": "Photo & Video",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/36/e9/f236e92a-3d45-37d0-1d46-e0d6f8dff22c/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/stop-motion-studio-pro/id640564761",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-11-12",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-paid"
    ]
   },
   {
@@ -3983,11 +3929,28 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-16",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
     "chart-free"
+   ]
+  },
+  {
+   "id": "828392046",
+   "name": "Teach Your Monster to Read",
+   "seller": "Teach Your Monster",
+   "genre": "Education",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/46/6e/12466e5c-d5bc-e220-00b4-c0af5905be33/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/teach-your-monster-to-read/id828392046",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-11-09",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-paid"
    ]
   },
   {
@@ -4000,7 +3963,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-04-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4017,7 +3980,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-04-28",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4034,7 +3997,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4051,7 +4014,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": true,
    "firstSeenDuo": null,
    "sources": [
@@ -4068,7 +4031,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4085,7 +4048,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-16",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4102,7 +4065,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-20",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": true,
    "firstSeenDuo": null,
    "sources": [
@@ -4119,7 +4082,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-11-26",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4136,7 +4099,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-03",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4153,7 +4116,24 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-08",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
+   "id": "1539090879",
+   "name": "TV Remote - Universal Control",
+   "seller": "EVOLLY.APP",
+   "genre": "Utilities",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/1d/8e/101d8e8b-35d9-bc3f-4f10-39a3e35a9772/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/tv-remote-universal-control/id1539090879",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-11-12",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4170,7 +4150,24 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
+   "id": "1058959277",
+   "name": "Uber Eats: Food & Groceries",
+   "seller": "Uber Technologies, Inc.",
+   "genre": "Food & Drink",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/07/fd/7207fdf3-9cda-2be2-936f-a57a44ff6b2f/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/uber-eats-food-groceries/id1058959277",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-14",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4187,24 +4184,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-09-30",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
-   "id": "336377331",
-   "name": "UPS",
-   "seller": "UPS",
-   "genre": "Business",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/17/40/54174024-0ece-a597-9dc5-922c547cf7f0/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/ups/id336377331",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-11-09",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4221,7 +4201,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-15",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4238,7 +4218,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4255,7 +4235,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-10-23",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4272,7 +4252,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4289,7 +4269,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-07",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4306,7 +4286,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4323,7 +4303,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4340,7 +4320,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-16",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4357,7 +4337,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-16",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4374,7 +4354,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-18",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4391,28 +4371,11 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-03",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
     "featured"
-   ]
-  },
-  {
-   "id": "1241909999",
-   "name": "WorkOutDoors",
-   "seller": "CCS Ltd",
-   "genre": "Health & Fitness",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/b2/52/47b25268-714b-fb3b-669a-9b46762f5dcb/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/workoutdoors/id1241909999",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-06-26",
-   "checkedAt": "2026-12-19",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
    ]
   },
   {
@@ -4425,7 +4388,7 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
@@ -4442,7 +4405,41 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-13",
-   "checkedAt": "2026-12-19",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
+   "id": "1017492454",
+   "name": "YouTube Music",
+   "seller": "Google",
+   "genre": "Music",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/ea/b8/bdeab817-685b-17bc-7780-ad71436716e3/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/youtube-music/id1017492454",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-19",
+   "checkedAt": "2026-12-20",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
+   "id": "1193350206",
+   "name": "YouTube TV",
+   "seller": "Google",
+   "genre": "Entertainment",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/28/24/572824e2-f79c-4fbb-9916-73c447081ff2/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/youtube-tv/id1193350206",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-09",
+   "checkedAt": "2026-12-20",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
    "sources": [
