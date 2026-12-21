@@ -1,20 +1,28 @@
 {
- "generatedAt": "2026-12-20T21:36:34Z",
+ "generatedAt": "2026-12-21T05:49:14Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 100,
-  "checked": 247
+  "duoReady": 103,
+  "checked": 241
  },
  "newToday": [
   {
-   "id": "892542000",
-   "name": "Board Game Stats"
+   "id": "401626263",
+   "name": "Airbnb"
   },
   {
-   "id": "6461348120",
-   "name": "R8 Companion"
+   "id": "1202650514",
+   "name": "HealthFit"
+  },
+  {
+   "id": "363978811",
+   "name": "Seconds Pro Interval Timer"
+  },
+  {
+   "id": "1304177471",
+   "name": "Superimpose X"
   }
  ],
- "errors": 0,
- "skippedKnownDuo": 98
+ "errors": 6,
+ "skippedKnownDuo": 0
 }
