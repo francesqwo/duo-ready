@@ -1,28 +1,24 @@
 {
- "generatedAt": "2026-12-22T13:59:20Z",
+ "generatedAt": "2026-12-22T23:06:23Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 103,
+  "duoReady": 98,
   "checked": 247
  },
  "newToday": [
   {
-   "id": "6825611661",
-   "name": "Google Antigravity"
+   "id": "339407922",
+   "name": "iBend Pipe"
   },
   {
-   "id": "6794501026",
-   "name": "Grok Bot"
+   "id": "1033342465",
+   "name": "Just Press Record"
   },
   {
-   "id": "6832067258",
-   "name": "Hidden - The Mental System"
-  },
-  {
-   "id": "754105884",
-   "name": "NightCap Camera: Long Exposure"
+   "id": "1113153706",
+   "name": "Microsoft Teams"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 99
+ "skippedKnownDuo": 95
 }
