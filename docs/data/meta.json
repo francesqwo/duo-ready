@@ -1,36 +1,32 @@
 {
- "generatedAt": "2026-12-23T06:08:55Z",
+ "generatedAt": "2026-12-23T13:47:37Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 103,
-  "checked": 242
+  "duoReady": 104,
+  "checked": 247
  },
  "newToday": [
   {
-   "id": "401626263",
-   "name": "Airbnb"
+   "id": "503451073",
+   "name": "Alibaba.com B2B Trade App"
   },
   {
-   "id": "1666653815",
-   "name": "HBO Max: Stream Movies & TV"
+   "id": "6745274862",
+   "name": "DealSeek: Coupons & Discounts"
   },
   {
-   "id": "1202650514",
-   "name": "HealthFit"
+   "id": "529379082",
+   "name": "Lyft"
   },
   {
-   "id": "325683306",
-   "name": "MyRadar Weather Radar Pro"
+   "id": "6821610088",
+   "name": "Miniature Studio"
   },
   {
-   "id": "972387337",
-   "name": "Scrivener"
-  },
-  {
-   "id": "6480136315",
-   "name": "Suno - AI Songs & Music Maker"
+   "id": "1370293473",
+   "name": "VPN - Super Unlimited Proxy"
   }
  ],
- "errors": 5,
- "skippedKnownDuo": 96
+ "errors": 0,
+ "skippedKnownDuo": 99
 }
