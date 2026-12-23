@@ -1,24 +1,36 @@
 {
- "generatedAt": "2026-12-22T23:06:23Z",
+ "generatedAt": "2026-12-23T06:08:55Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 98,
-  "checked": 247
+  "duoReady": 103,
+  "checked": 242
  },
  "newToday": [
   {
-   "id": "339407922",
-   "name": "iBend Pipe"
+   "id": "401626263",
+   "name": "Airbnb"
   },
   {
-   "id": "1033342465",
-   "name": "Just Press Record"
+   "id": "1666653815",
+   "name": "HBO Max: Stream Movies & TV"
   },
   {
-   "id": "1113153706",
-   "name": "Microsoft Teams"
+   "id": "1202650514",
+   "name": "HealthFit"
+  },
+  {
+   "id": "325683306",
+   "name": "MyRadar Weather Radar Pro"
+  },
+  {
+   "id": "972387337",
+   "name": "Scrivener"
+  },
+  {
+   "id": "6480136315",
+   "name": "Suno - AI Songs & Music Maker"
   }
  ],
- "errors": 0,
- "skippedKnownDuo": 95
+ "errors": 5,
+ "skippedKnownDuo": 96
 }
