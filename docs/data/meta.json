@@ -1,32 +1,24 @@
 {
- "generatedAt": "2026-12-23T13:47:37Z",
+ "generatedAt": "2026-12-23T22:55:58Z",
  "totals": {
-  "tracked": 247,
-  "duoReady": 104,
-  "checked": 247
+  "tracked": 246,
+  "duoReady": 102,
+  "checked": 245
  },
  "newToday": [
   {
-   "id": "503451073",
-   "name": "Alibaba.com B2B Trade App"
+   "id": "1202650514",
+   "name": "HealthFit"
   },
   {
-   "id": "6745274862",
-   "name": "DealSeek: Coupons & Discounts"
+   "id": "1033342465",
+   "name": "Just Press Record"
   },
   {
-   "id": "529379082",
-   "name": "Lyft"
-  },
-  {
-   "id": "6821610088",
-   "name": "Miniature Studio"
-  },
-  {
-   "id": "1370293473",
-   "name": "VPN - Super Unlimited Proxy"
+   "id": "1113153706",
+   "name": "Microsoft Teams"
   }
  ],
- "errors": 0,
+ "errors": 1,
  "skippedKnownDuo": 99
 }
