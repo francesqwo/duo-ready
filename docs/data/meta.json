@@ -1,20 +1,40 @@
 {
- "generatedAt": "2026-12-24T06:05:36Z",
+ "generatedAt": "2026-12-24T13:52:20Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 99,
+  "duoReady": 103,
   "checked": 247
  },
  "newToday": [
   {
-   "id": "1666653815",
-   "name": "HBO Max: Stream Movies & TV"
+   "id": "401626263",
+   "name": "Airbnb"
   },
   {
-   "id": "529379082",
-   "name": "Lyft"
+   "id": "503451073",
+   "name": "Alibaba.com B2B Trade App"
+  },
+  {
+   "id": "6498623389",
+   "name": "Folium"
+  },
+  {
+   "id": "6823045499",
+   "name": "IvyPod"
+  },
+  {
+   "id": "754105884",
+   "name": "NightCap Camera: Long Exposure"
+  },
+  {
+   "id": "886445756",
+   "name": "Tubi: Movies & Live TV"
+  },
+  {
+   "id": "1370293473",
+   "name": "VPN - Super Unlimited Proxy"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 91
+ "skippedKnownDuo": 96
 }
