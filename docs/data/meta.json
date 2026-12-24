@@ -1,24 +1,20 @@
 {
- "generatedAt": "2026-12-23T22:55:58Z",
+ "generatedAt": "2026-12-24T06:05:36Z",
  "totals": {
-  "tracked": 246,
-  "duoReady": 102,
-  "checked": 245
+  "tracked": 247,
+  "duoReady": 99,
+  "checked": 247
  },
  "newToday": [
   {
-   "id": "1202650514",
-   "name": "HealthFit"
+   "id": "1666653815",
+   "name": "HBO Max: Stream Movies & TV"
   },
   {
-   "id": "1033342465",
-   "name": "Just Press Record"
-  },
-  {
-   "id": "1113153706",
-   "name": "Microsoft Teams"
+   "id": "529379082",
+   "name": "Lyft"
   }
  ],
- "errors": 1,
- "skippedKnownDuo": 99
+ "errors": 0,
+ "skippedKnownDuo": 91
 }
