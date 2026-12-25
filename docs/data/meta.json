@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-25T13:45:01Z",
+ "generatedAt": "2026-12-25T22:54:31Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 98,
+  "duoReady": 91,
   "checked": 247
  },
  "newToday": [
   {
-   "id": "503451073",
-   "name": "Alibaba.com B2B Trade App"
+   "id": "302584613",
+   "name": "Amazon Kindle: Reading App"
   },
   {
-   "id": "6498623389",
-   "name": "Folium"
+   "id": "1202650514",
+   "name": "HealthFit"
   },
   {
-   "id": "6756558351",
-   "name": "Scroll The Bible"
+   "id": "1033342465",
+   "name": "Just Press Record"
   },
   {
-   "id": "1370293473",
-   "name": "VPN - Super Unlimited Proxy"
+   "id": "6461348120",
+   "name": "R8 Companion"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 94
+ "skippedKnownDuo": 87
 }
