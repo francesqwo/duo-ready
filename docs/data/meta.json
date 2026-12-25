@@ -1,20 +1,28 @@
 {
- "generatedAt": "2026-12-24T22:55:19Z",
+ "generatedAt": "2026-12-25T06:01:48Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 99,
+  "duoReady": 98,
   "checked": 247
  },
  "newToday": [
   {
-   "id": "962194608",
-   "name": "Google Photos: Backup & Edit"
+   "id": "1625671285",
+   "name": "Bambu Handy"
   },
   {
-   "id": "1373567447",
-   "name": "Loon"
+   "id": "363738376",
+   "name": "forScore"
+  },
+  {
+   "id": "1043729482",
+   "name": "Magic Fireplace"
+  },
+  {
+   "id": "357404131",
+   "name": "Slow Shutter Cam"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 97
+ "skippedKnownDuo": 94
 }
