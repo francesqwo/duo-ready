@@ -1,20 +1,28 @@
 {
- "generatedAt": "2026-12-26T13:00:38Z",
+ "generatedAt": "2026-12-26T21:48:44Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 91,
+  "duoReady": 94,
   "checked": 247
  },
  "newToday": [
   {
-   "id": "892542000",
-   "name": "Board Game Stats"
+   "id": "962194608",
+   "name": "Google Photos: Backup & Edit"
   },
   {
-   "id": "6670324846",
-   "name": "Grok"
+   "id": "1033342465",
+   "name": "Just Press Record"
+  },
+  {
+   "id": "1373567447",
+   "name": "Loon"
+  },
+  {
+   "id": "371817955",
+   "name": "Sporty's E6B Flight Computer"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 89
+ "skippedKnownDuo": 90
 }
