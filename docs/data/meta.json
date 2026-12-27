@@ -1,20 +1,28 @@
 {
- "generatedAt": "2026-12-27T05:48:01Z",
+ "generatedAt": "2026-12-27T13:15:50Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 94,
+  "duoReady": 97,
   "checked": 247
  },
  "newToday": [
   {
-   "id": "401626263",
-   "name": "Airbnb"
+   "id": "503451073",
+   "name": "Alibaba.com B2B Trade App"
   },
   {
-   "id": "6744257048",
-   "name": "Tesla Robotaxi"
+   "id": "529379082",
+   "name": "Lyft"
+  },
+  {
+   "id": "6842525823",
+   "name": "Retro Album: Photo Book"
+  },
+  {
+   "id": "6758667154",
+   "name": "VibeShort: AI Short Dramas"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 92
+ "skippedKnownDuo": 93
 }
