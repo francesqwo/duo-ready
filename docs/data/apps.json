@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-27T13:15:50Z",
+ "generatedAt": "2026-12-27T22:16:11Z",
  "totals": {
-  "tracked": 247,
-  "duoReady": 97,
-  "checked": 247
+  "tracked": 246,
+  "duoReady": 100,
+  "checked": 245
  },
  "apps": [
   {
@@ -24,6 +24,25 @@
    "firstSeenDuo": "2026-12-19",
    "sources": [
     "featured"
+   ]
+  },
+  {
+   "id": "1470214600",
+   "name": "2Do: To Do List & Task Manager",
+   "seller": "Beehive Innovations Services",
+   "genre": "Productivity",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/d8/4b/86d84b1f-9f0d-6f72-7560-6e5b7e0d93c0/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/2do-to-do-list-task-manager/id1470214600",
+   "duo": true,
+   "duoShots": [
+    "2853x2007"
+   ],
+   "latestRelease": "2026-12-12",
+   "checkedAt": "2026-12-27",
+   "notesMentionDuo": false,
+   "firstSeenDuo": "2026-12-27",
+   "sources": [
+    "chart-paid"
    ]
   },
   {
@@ -85,25 +104,6 @@
    ]
   },
   {
-   "id": "302584613",
-   "name": "Amazon Kindle: Reading App",
-   "seller": "AMZN Mobile LLC",
-   "genre": "Books",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/fe/c1/ecfec1ce-b697-f435-9348-8bc4dbda1ab1/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/amazon-kindle-reading-app/id302584613",
-   "duo": true,
-   "duoShots": [
-    "2853x2007"
-   ],
-   "latestRelease": "2026-12-03",
-   "checkedAt": "2026-12-25",
-   "notesMentionDuo": false,
-   "firstSeenDuo": "2026-12-25",
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
    "id": "545519333",
    "name": "Amazon Prime Video",
    "seller": "AMZN Mobile LLC",
@@ -118,6 +118,25 @@
    "checkedAt": "2026-12-15",
    "notesMentionDuo": false,
    "firstSeenDuo": "2026-12-15",
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
+   "id": "6752929120",
+   "name": "AntiqSnap: Antique Identifier",
+   "seller": "Next Vision Limited",
+   "genre": "Reference",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/c7/18/12c718f3-6af5-aad1-79e1-218a1c36f91d/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120",
+   "duo": true,
+   "duoShots": [
+    "2007x2853"
+   ],
+   "latestRelease": "2026-12-18",
+   "checkedAt": "2026-12-27",
+   "notesMentionDuo": false,
+   "firstSeenDuo": "2026-12-27",
    "sources": [
     "chart-free"
    ]
@@ -334,6 +353,25 @@
    "firstSeenDuo": "2026-12-12",
    "sources": [
     "featured"
+   ]
+  },
+  {
+   "id": "6745274862",
+   "name": "DealSeek: Coupons & Discounts",
+   "seller": "DealSeek LLC",
+   "genre": "Shopping",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/3d/12/f23d1234-e2cb-46b8-40f7-ca5a65621c56/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/dealseek-coupons-discounts/id6745274862",
+   "duo": true,
+   "duoShots": [
+    "2853x2007"
+   ],
+   "latestRelease": "2026-12-26",
+   "checkedAt": "2026-12-27",
+   "notesMentionDuo": false,
+   "firstSeenDuo": "2026-12-27",
+   "sources": [
+    "chart-free"
    ]
   },
   {
@@ -615,6 +653,25 @@
    ]
   },
   {
+   "id": "1202650514",
+   "name": "HealthFit",
+   "seller": "Stephane Lizeray",
+   "genre": "Health & Fitness",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/80/f6/dc80f6de-864b-997b-cdce-085d8be4cbcc/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/healthfit/id1202650514",
+   "duo": true,
+   "duoShots": [
+    "1398x2034"
+   ],
+   "latestRelease": "2026-12-07",
+   "checkedAt": "2026-12-27",
+   "notesMentionDuo": false,
+   "firstSeenDuo": "2026-12-27",
+   "sources": [
+    "chart-paid"
+   ]
+  },
+  {
    "id": "389801252",
    "name": "Instagram",
    "seller": "Instagram, Inc.",
@@ -752,6 +809,26 @@
    ]
   },
   {
+   "id": "1373567447",
+   "name": "Loon",
+   "seller": "Loon Lab Limited",
+   "genre": "Utilities",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/aa/57/26aa57b4-794d-d2ac-b655-4eb55ce4b46b/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/loon/id1373567447",
+   "duo": true,
+   "duoShots": [
+    "1398x2034",
+    "2853x2007"
+   ],
+   "latestRelease": "2026-12-24",
+   "checkedAt": "2026-12-27",
+   "notesMentionDuo": false,
+   "firstSeenDuo": "2026-12-27",
+   "sources": [
+    "chart-paid"
+   ]
+  },
+  {
    "id": "1062022008",
    "name": "LumaFusion",
    "seller": "Luma Touch LLC",
@@ -768,26 +845,6 @@
    "firstSeenDuo": "2026-12-05",
    "sources": [
     "chart-paid"
-   ]
-  },
-  {
-   "id": "529379082",
-   "name": "Lyft",
-   "seller": "Lyft, Inc.",
-   "genre": "Travel",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/9a/8b/9e9a8b22-077e-ee2a-6938-1aa4230b0e0c/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/lyft/id529379082",
-   "duo": true,
-   "duoShots": [
-    "1398x2034",
-    "2853x2007"
-   ],
-   "latestRelease": "2026-12-14",
-   "checkedAt": "2026-12-27",
-   "notesMentionDuo": false,
-   "firstSeenDuo": "2026-12-27",
-   "sources": [
-    "chart-free"
    ]
   },
   {
@@ -2344,6 +2401,23 @@
    ]
   },
   {
+   "id": "535509415",
+   "name": "Costco",
+   "seller": "Costco Wholesale Corporation",
+   "genre": "Shopping",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/03/cf/0b03cf68-bcca-2877-235c-b23f7b70ac9c/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/costco/id535509415",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-11-13",
+   "checkedAt": "2026-12-27",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
    "id": "6748243845",
    "name": "Cozmo Robot",
    "seller": "Digital Dream Labs LLC",
@@ -2392,6 +2466,23 @@
    "firstSeenDuo": null,
    "sources": [
     "featured"
+   ]
+  },
+  {
+   "id": "6851308491",
+   "name": "Dial Studio: SciFi Watch Faces",
+   "seller": "Jim McKinstry",
+   "genre": "Utilities",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/67/a3/8f67a3cb-fe15-4a3b-f9db-9730b49e0616/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/dial-studio-scifi-watch-faces/id6851308491",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-26",
+   "checkedAt": "2026-12-27",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-paid"
    ]
   },
   {
@@ -2514,6 +2605,23 @@
    ]
   },
   {
+   "id": "6738967378",
+   "name": "Edits: Video Editor",
+   "seller": "Instagram, Inc.",
+   "genre": "Photo & Video",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/d0/27/20d027b6-cf61-ecce-4f6d-b401b5cf16eb/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/edits-video-editor/id6738967378",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-21",
+   "checkedAt": "2026-12-27",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
    "id": "6785658490",
    "name": "EpicenterDSP Player",
    "seller": "ABRAHAM ISAIAS GARCIA BARRAGAN",
@@ -2557,23 +2665,6 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-17",
-   "checkedAt": "2026-12-27",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
-   "id": "1583952894",
-   "name": "Fahlo Animal Tracker",
-   "seller": "Fahlo",
-   "genre": "Entertainment",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/87/13/0e871328-5f73-99d2-c5a3-ff3d39323b1f/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/fahlo-animal-tracker/id1583952894",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-24",
    "checkedAt": "2026-12-27",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
@@ -2718,23 +2809,6 @@
    ]
   },
   {
-   "id": "1360656789",
-   "name": "Ghost Science M3",
-   "seller": "Michael Weber",
-   "genre": "Entertainment",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/76/14/3b761476-0a09-51f5-72dc-19bbe283d493/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/ghost-science-m3/id1360656789",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-05-28",
-   "checkedAt": "2026-12-27",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
-   ]
-  },
-  {
    "id": "422689480",
    "name": "Gmail - Email by Google",
    "seller": "Google",
@@ -2812,6 +2886,23 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-11",
+   "checkedAt": "2026-12-27",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-free"
+   ]
+  },
+  {
+   "id": "6752552771",
+   "name": "GovAuctions.com - Shop Surplus",
+   "seller": "Auctions",
+   "genre": "Shopping",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/2c/3c/d92c3cb6-e7c1-d79b-4d2c-74d1c65a36a8/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/govauctions-com-shop-surplus/id6752552771",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-09",
    "checkedAt": "2026-12-27",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
@@ -2931,23 +3022,6 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-08",
-   "checkedAt": "2026-12-27",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
-   ]
-  },
-  {
-   "id": "441179131",
-   "name": "ibis Paint",
-   "seller": "ibis inc.",
-   "genre": "Graphics & Design",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/7a/31/817a312d-6c5d-bc51-ffbc-a77d2133ccd6/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/ibis-paint/id441179131",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-15",
    "checkedAt": "2026-12-27",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
@@ -3109,15 +3183,15 @@
    ]
   },
   {
-   "id": "6778099993",
-   "name": "Manager for Scooters",
-   "seller": "Radoslaw Marciniak",
-   "genre": "Travel",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/48/b1/b648b1e7-d0f0-336f-f12b-a093db443de1/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/manager-for-scooters/id6778099993",
+   "id": "1589391989",
+   "name": "Mapper for Safari",
+   "seller": "Alex Kitcoff",
+   "genre": "Utilities",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/87/84/de8784bc-19a5-ffba-abda-1617f739daa0/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/mapper-for-safari/id1589391989",
    "duo": false,
    "duoShots": [],
-   "latestRelease": "2026-09-03",
+   "latestRelease": "2026-05-14",
    "checkedAt": "2026-12-27",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
@@ -3330,23 +3404,6 @@
    ]
   },
   {
-   "id": "348094874",
-   "name": "Pano Tuner – Chromatic Tuner",
-   "seller": "Kaleloft Limited Liability Company",
-   "genre": "Music",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/13/91/1e139110-c712-1247-366b-e804b27fafde/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/pano-tuner-chromatic-tuner/id348094874",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-21",
-   "checkedAt": "2026-12-27",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
-   ]
-  },
-  {
    "id": "283646709",
    "name": "PayPal - Pay, Send, Save",
    "seller": "PayPal, Inc.",
@@ -3361,6 +3418,23 @@
    "firstSeenDuo": null,
    "sources": [
     "chart-free"
+   ]
+  },
+  {
+   "id": "951627022",
+   "name": "Photo Scan Plus",
+   "seller": "Photomyne LTD",
+   "genre": "Photo & Video",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/48/7c/c4/487cc498-c21d-5af5-5b9c-af7249fcf0fd/Placeholder.mill/96x96bb.png",
+   "url": "https://apps.apple.com/us/app/photo-scan-plus/id951627022",
+   "duo": false,
+   "duoShots": [],
+   "latestRelease": "2026-12-01",
+   "checkedAt": "2026-12-27",
+   "notesMentionDuo": false,
+   "firstSeenDuo": null,
+   "sources": [
+    "chart-paid"
    ]
   },
   {
@@ -3475,23 +3549,6 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2015-08-20",
-   "checkedAt": "2026-12-27",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
-   ]
-  },
-  {
-   "id": "730712409",
-   "name": "ProCam - Pro Camera",
-   "seller": "Tinkerworks Apps",
-   "genre": "Photo & Video",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/02/8a/4a028a59-09af-fcb6-d476-93680326ceb1/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/procam-pro-camera/id730712409",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-11-12",
    "checkedAt": "2026-12-27",
    "notesMentionDuo": false,
    "firstSeenDuo": null,
@@ -3704,23 +3761,6 @@
    ]
   },
   {
-   "id": "6749187530",
-   "name": "SlushIQ: Slushie Recipes",
-   "seller": "Michael Sturgis",
-   "genre": "Food & Drink",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/b2/ca/06b2ca2b-6a0e-5410-4bdd-de606107849f/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/slushiq-slushie-recipes/id6749187530",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-07-30",
-   "checkedAt": "2026-12-27",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-paid"
-   ]
-  },
-  {
    "id": "1222822904",
    "name": "SmartThings",
    "seller": "Samsung Electronics Co., Ltd.",
@@ -3786,23 +3826,6 @@
    "firstSeenDuo": null,
    "sources": [
     "featured"
-   ]
-  },
-  {
-   "id": "1168502924",
-   "name": "Sony | Sound Connect",
-   "seller": "Sony Corporation",
-   "genre": "Utilities",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/f9/66/ebf96682-1476-ac39-18b6-c4f6b8e686bf/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/sony-sound-connect/id1168502924",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-11-26",
-   "checkedAt": "2026-12-27",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
    ]
   },
   {
@@ -4163,23 +4186,6 @@
    ]
   },
   {
-   "id": "1539090879",
-   "name": "TV Remote - Universal Control",
-   "seller": "EVOLLY.APP",
-   "genre": "Utilities",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/1d/8e/101d8e8b-35d9-bc3f-4f10-39a3e35a9772/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/tv-remote-universal-control/id1539090879",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-11-12",
-   "checkedAt": "2026-12-27",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
    "id": "368677368",
    "name": "Uber - Rides, Eats, Hotels",
    "seller": "Uber Technologies, Inc.",
@@ -4427,23 +4433,6 @@
    "duo": false,
    "duoShots": [],
    "latestRelease": "2026-12-23",
-   "checkedAt": "2026-12-27",
-   "notesMentionDuo": false,
-   "firstSeenDuo": null,
-   "sources": [
-    "chart-free"
-   ]
-  },
-  {
-   "id": "1412039719",
-   "name": "Yoto: Music, Stories, Sleep",
-   "seller": "Yoto Ltd",
-   "genre": "Entertainment",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/f9/91/95f99118-d301-1a51-5696-e5f281550de7/Placeholder.mill/96x96bb.png",
-   "url": "https://apps.apple.com/us/app/yoto-music-stories-sleep/id1412039719",
-   "duo": false,
-   "duoShots": [],
-   "latestRelease": "2026-12-15",
    "checkedAt": "2026-12-27",
    "notesMentionDuo": false,
    "firstSeenDuo": null,

@@ -1,28 +1,32 @@
 {
- "generatedAt": "2026-12-27T13:15:50Z",
+ "generatedAt": "2026-12-27T22:16:11Z",
  "totals": {
-  "tracked": 247,
-  "duoReady": 97,
-  "checked": 247
+  "tracked": 246,
+  "duoReady": 100,
+  "checked": 245
  },
  "newToday": [
   {
-   "id": "503451073",
-   "name": "Alibaba.com B2B Trade App"
+   "id": "1470214600",
+   "name": "2Do: To Do List & Task Manager"
   },
   {
-   "id": "529379082",
-   "name": "Lyft"
+   "id": "6752929120",
+   "name": "AntiqSnap: Antique Identifier"
   },
   {
-   "id": "6842525823",
-   "name": "Retro Album: Photo Book"
+   "id": "6745274862",
+   "name": "DealSeek: Coupons & Discounts"
   },
   {
-   "id": "6758667154",
-   "name": "VibeShort: AI Short Dramas"
+   "id": "1202650514",
+   "name": "HealthFit"
+  },
+  {
+   "id": "1373567447",
+   "name": "Loon"
   }
  ],
- "errors": 0,
- "skippedKnownDuo": 93
+ "errors": 1,
+ "skippedKnownDuo": 95
 }
