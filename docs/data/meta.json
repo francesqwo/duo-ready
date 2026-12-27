@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:48:44Z",
+ "generatedAt": "2026-12-27T05:48:01Z",
  "totals": {
   "tracked": 247,
   "duoReady": 94,
@@ -7,22 +7,14 @@
  },
  "newToday": [
   {
-   "id": "962194608",
-   "name": "Google Photos: Backup & Edit"
+   "id": "401626263",
+   "name": "Airbnb"
   },
   {
-   "id": "1033342465",
-   "name": "Just Press Record"
-  },
-  {
-   "id": "1373567447",
-   "name": "Loon"
-  },
-  {
-   "id": "371817955",
-   "name": "Sporty's E6B Flight Computer"
+   "id": "6744257048",
+   "name": "Tesla Robotaxi"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 90
+ "skippedKnownDuo": 92
 }
