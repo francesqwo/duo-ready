@@ -1,18 +1,22 @@
 {
- "generatedAt": "2026-12-30T06:27:04Z",
+ "generatedAt": "2026-12-30T23:37:08Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 100,
+  "duoReady": 101,
   "checked": 247
  },
  "newToday": [
   {
-   "id": "6825181273",
-   "name": "AltoPaint: Oil & Watercolor"
+   "id": "339407922",
+   "name": "iBend Pipe"
   },
   {
-   "id": "6744257048",
-   "name": "Tesla Robotaxi"
+   "id": "1489470545",
+   "name": "iFacialMocap"
+  },
+  {
+   "id": "357404131",
+   "name": "Slow Shutter Cam"
   }
  ],
  "errors": 0,
