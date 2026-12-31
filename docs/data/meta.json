@@ -1,20 +1,32 @@
 {
- "generatedAt": "2026-12-31T06:22:59Z",
+ "generatedAt": "2026-12-31T19:50:14Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 101,
+  "duoReady": 102,
   "checked": 247
  },
  "newToday": [
   {
-   "id": "6737280679",
-   "name": "FSD Hunter"
+   "id": "6825181273",
+   "name": "AltoPaint: Oil & Watercolor"
   },
   {
-   "id": "6461348120",
-   "name": "R8 Companion"
+   "id": "897446215",
+   "name": "Canva: AI Video & Photo Editor"
+  },
+  {
+   "id": "1440996640",
+   "name": "Flat Earth Sun, Moon & Zodiac"
+  },
+  {
+   "id": "1202650514",
+   "name": "HealthFit"
+  },
+  {
+   "id": "363978811",
+   "name": "Seconds Pro Interval Timer"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 99
+ "skippedKnownDuo": 97
 }
