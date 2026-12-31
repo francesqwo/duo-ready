@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:37:08Z",
+ "generatedAt": "2026-12-31T06:22:59Z",
  "totals": {
   "tracked": 247,
   "duoReady": 101,
@@ -7,18 +7,14 @@
  },
  "newToday": [
   {
-   "id": "339407922",
-   "name": "iBend Pipe"
+   "id": "6737280679",
+   "name": "FSD Hunter"
   },
   {
-   "id": "1489470545",
-   "name": "iFacialMocap"
-  },
-  {
-   "id": "357404131",
-   "name": "Slow Shutter Cam"
+   "id": "6461348120",
+   "name": "R8 Companion"
   }
  ],
  "errors": 0,
- "skippedKnownDuo": 98
+ "skippedKnownDuo": 99
 }
