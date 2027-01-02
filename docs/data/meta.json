@@ -1,30 +1,46 @@
 {
- "generatedAt": "2027-01-01T19:52:52Z",
+ "generatedAt": "2027-01-02T06:13:55Z",
  "totals": {
   "tracked": 247,
-  "duoReady": 100,
+  "duoReady": 104,
   "checked": 247
  },
  "newToday": [
   {
-   "id": "1440996640",
-   "name": "Flat Earth Sun, Moon & Zodiac"
+   "id": "1625671285",
+   "name": "Bambu Handy"
   },
   {
-   "id": "962194608",
-   "name": "Google Photos: Backup & Edit"
+   "id": "6745089450",
+   "name": "Bible Widgets: Verses & Prayer"
   },
   {
-   "id": "1373567447",
-   "name": "Loon"
+   "id": "436491861",
+   "name": "Domino's Pizza USA"
   },
   {
-   "id": "766098740",
-   "name": "PushFit Pro"
+   "id": "363738376",
+   "name": "forScore"
   },
   {
-   "id": "1370293473",
-   "name": "VPN - Super Unlimited Proxy"
+   "id": "1489470545",
+   "name": "iFacialMocap"
+  },
+  {
+   "id": "754105884",
+   "name": "NightCap Camera: Long Exposure"
+  },
+  {
+   "id": "363978811",
+   "name": "Seconds Pro Interval Timer"
+  },
+  {
+   "id": "297430070",
+   "name": "Target: Shop. Style. Save."
+  },
+  {
+   "id": "6817187484",
+   "name": "Untraced: Find the Suspect"
   }
  ],
  "errors": 0,
